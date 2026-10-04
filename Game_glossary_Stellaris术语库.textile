@@ -1,0 +1,1864 @@
+source	target	tgt_lng
+Stellaris	群星	zh-CN
+enomorph Army	异形部队	zh-CN
+Warplings	曲跃雏	zh-CN
+Undead Defense Army	不死军防御部队	zh-CN
+Undead Army	不死军	zh-CN
+Rampaging Forest	暴走森林	zh-CN
+Titanic Guardian	巨兽护卫	zh-CN
+Azizian Army	阿兹詹虫军团	zh-CN
+Titanic Beast	泰坦巨兽	zh-CN
+Prethoryn Army	索林原虫部队	zh-CN
+Post-Atomic Army	后原子时代部队	zh-CN
+Industrial Army	工业时代部队	zh-CN
+Slave Army	奴隶部队	zh-CN
+Psionic Avatar	灵能化身	zh-CN
+Sentinels	哨兵	zh-CN
+Robotic Garrison	机器人占领部队	zh-CN
+Robotic Defense Army	机器人防御部队	zh-CN
+Robotic Assault Army	机器人进攻部队	zh-CN
+Rebel Slave Company	奴隶叛军	zh-CN
+Rebel Army	叛军	zh-CN
+Psionic Army	灵能部队	zh-CN
+Primitive Army	土著部队	zh-CN
+Primitive Army	土著部队	zh-CN
+Post-Atomic Army	后原子时代部队	zh-CN
+Garrison	占领军	zh-CN
+Mutant Horde	变种人集群	zh-CN
+Mercenary Army	佣兵陆军	zh-CN
+Mechanized Mercenary Army	机械化佣兵陆军	zh-CN
+Drone Garrison	无人机占领部队	zh-CN
+Drone Grid	无人机网络	zh-CN
+Mega-Warform	巨型战体	zh-CN
+Battle Frame Army	机械战甲部队	zh-CN
+Hunter-Killer Army	猎杀者部队	zh-CN
+Ketling Army	鼠人部队	zh-CN
+Industrial Army	工业时代部队	zh-CN
+Imperial Legion	帝国军团	zh-CN
+Living Snow Warrior	活雪勇士	zh-CN
+Nanite Warform	纳米机器战体	zh-CN
+Giant Undead Army	不死巨兽军团	zh-CN
+Gene Warrior Army	基因战士部队	zh-CN
+Flamestorm Troopers	焰爆部队	zh-CN
+Enraged Colonists	愤怒的殖民者	zh-CN
+Defense Army	防御部队	zh-CN
+Cybrex Warform	赛博勒克斯战体	zh-CN
+Subterranean Crystalline Entity	地下晶态实体	zh-CN
+Clone Army	克隆人部队	zh-CN
+C.A.R.E Mega-Warform C.A.R.E	巨型战体	zh-CN
+Assault Army	进攻部队	zh-CN
+Android Garrison	智能人协军	zh-CN
+Android Defense Army	智能人防御部队	zh-CN
+Android Assault Army	智能人军	zh-CN
+Xeno-Compatibility	跨物种杂交	zh-CN
+World Shaper	星球塑形师	zh-CN
+Voidborne	太空子民	zh-CN
+Universal Transactions	寰宇贸易	zh-CN
+Transcendent Learning	卓越学术	zh-CN
+Transcendence	超凡入圣	zh-CN
+The Flesh is Weak	血肉苦弱	zh-CN
+Technological Ascendancy	科技至上	zh-CN
+Synthetic Evolution	合成进化	zh-CN
+Synthetic Age	合成时代	zh-CN
+Shared Destiny	共同命运	zh-CN
+Organo-Machine Interfacing	有机机械交互	zh-CN
+One Vision	万众一心	zh-CN
+Nihilistic Acquisition	强取豪夺	zh-CN
+Mind over Matter	心胜于物	zh-CN
+Mastery of Nature	掌控自然	zh-CN
+Master Builders	建筑大师	zh-CN
+Machine Worlds	机械世界	zh-CN
+Lord of War	战争之王	zh-CN
+Interstellar Dominion	星际主权	zh-CN
+Imperial Prerogative	中央特权	zh-CN
+Hydrocentric	水之心	zh-CN
+Hive Worlds	蜂巢星球	zh-CN
+Grasp the Void	掌握太虚	zh-CN
+Galactic Wonders	星河奇迹	zh-CN
+Galactic Force Projection	星河力量投射	zh-CN
+Galactic Contender	逐鹿星河	zh-CN
+Executive Vigor	高效行政	zh-CN
+Evolutionary Mastery	掌控进化	zh-CN
+Eternal Vigilance	戒心永存	zh-CN
+Enigmatic Engineering	天机工程	zh-CN
+Biomorphosis	基因重塑	zh-CN
+Detox	排毒	zh-CN
+Defender of the Galaxy	星河卫士	zh-CN
+Cosmogenesis	宇宙创生	zh-CN
+Consecrated Worlds	祝圣世界	zh-CN
+Colossus Project	巨像计划	zh-CN
+Behemoth Fury	巨兽之怒	zh-CN
+Galactic Nemesis	星海天罚	zh-CN
+Arcology Project	理想城计划	zh-CN
+Oligarchic	寡头制	zh-CN
+Neural Chorus	神经合唱	zh-CN
+Mutualistic Intelligence	共生智能	zh-CN
+Memory Aggregator	记忆聚合器	zh-CN
+Machine Intelligence	机械智能	zh-CN
+Imperial	帝制	zh-CN
+Hive Mind	蜂巢思维	zh-CN
+Dictatorial	独裁制	zh-CN
+Democratic	民主制	zh-CN
+Corporate	企业政府	zh-CN
+Ancient Machine Intelligence	远古机械智能	zh-CN
+Xeno Outreach	异星扩张	zh-CN
+A New Generation	新兴世代	zh-CN
+Slave Optimizations	奴隶优化	zh-CN
+Skill Development	技能发展	zh-CN
+Selective Nostalgia	优选传统	zh-CN
+Scientific Leap	科技飞跃	zh-CN
+Public Discourse	公共演讲	zh-CN
+No agenda	没有议程	zh-CN
+Fleet Expansion	舰队扩张	zh-CN
+Native Privilege	本族优待	zh-CN
+National Purity	民族纯正	zh-CN
+Develop Industry	工业发展	zh-CN
+Import / Export	进口/出口	zh-CN
+Grow Economy	经济增长	zh-CN
+Expansionist Overtures	扩张决议	zh-CN
+Secure the Borders	保卫边疆	zh-CN
+Selective	选择性	zh-CN
+Raiding	掠袭	zh-CN
+Javorian Pox	贾沃疹	zh-CN
+Indiscriminate	无差别	zh-CN
+Armageddon	末日审判	zh-CN
+Hyperlane Registrar	超空间航道登记处	zh-CN
+Transit Hub	运输枢纽	zh-CN
+Trader Proxy Office	贸易代理人办公室	zh-CN
+Titan Assembly Yards	泰坦组装厂	zh-CN
+Target Uplink Computer	目标上行计算机	zh-CN
+Shroud Beacon	虚境信标	zh-CN
+Salvage Works	打捞工房	zh-CN
+The Giga-Mall	超巨型商场	zh-CN
+Synaptic Relays	突触中继器	zh-CN
+Low Gravity Mega-Refiners	低重力巨型精炼器	zh-CN
+Orbital Maintenance Drops	在轨维护投放系统	zh-CN
+Climate Optimization Stations	气候优化站	zh-CN
+Stratospheric Ionization Elements	平流层离子化电热丝	zh-CN
+Orbital Logistics Systems	在轨物流系统	zh-CN
+Orbital Filing System	在轨归档系统	zh-CN
+Alloy Processing Facilities	合金处理工厂	zh-CN
+Resource Silos	资源仓库	zh-CN
+Offworld Trading Company	外星贸易公司	zh-CN
+Offspring Outlook	子嗣瞭望台	zh-CN
+Nebula Refinery	星云精炼厂	zh-CN
+Naval Logistics Office	舰队后勤办公室	zh-CN
+Mercenary Garrison	雇佣兵军营	zh-CN
+Listening Post	监听哨站	zh-CN
+Ice Mining Station	冰开采站	zh-CN
+Hydroponics Bay	水培舱	zh-CN
+Fleet Academy	舰队学院	zh-CN
+Dragon Hatchery	龙孵化器	zh-CN
+Disruption Field Generator	干扰力场发生器	zh-CN
+Defense-Grid Supercomputer	防御网超级电脑	zh-CN
+Deep Space Black Site	深空黑点	zh-CN
+Curator Think Tank	策展人智库	zh-CN
+Crew Quarters	船员居住舱	zh-CN
+Communications Jammer	通讯扰乱装置	zh-CN
+Command Center	指挥中心	zh-CN
+Colossal Assembly Yards	巨像装配厂	zh-CN
+Black Hole Observatory	黑洞瞭望站	zh-CN
+Art College	艺术学院	zh-CN
+Orbital Assembly Complex	轨道装配复合体	zh-CN
+Overlord Garrison	宗主驻营	zh-CN
+Obelisk of Zanaam	扎娜姆方尖碑	zh-CN
+Alien Zoo	异星动物园	zh-CN
+Xeno-Outreach Agency	外星拓展中介	zh-CN
+Wrecking Yards	拆解厂	zh-CN
+Spiral-Hewn Mine	螺旋开采矿场	zh-CN
+Loop-Plowed Farm	圆环耕种农场	zh-CN
+Wildcat Mining Operations	非法开采作业	zh-CN
+Waste Reprocessing Center	废物回收中心	zh-CN
+War Factory	战争工厂	zh-CN
+Visitor Center	游客中心	zh-CN
+Virtual Entertainment Studios	虚拟娱乐工作室	zh-CN
+Underground Vault	地下避难所	zh-CN
+Underground Vault	地下避难所	zh-CN
+Urban Dwellings	市区住宅	zh-CN
+Uplink Node	上行链路节点	zh-CN
+Unit Assembly Plant	单位组装工厂	zh-CN
+Underground Clubs	地下俱乐部	zh-CN
+Concealed Drug Labs	地下制毒工厂	zh-CN
+Alien Toy Factory	外星人玩具厂	zh-CN
+Zone A A	区域	zh-CN
+Temple of Prosperity	繁荣神殿	zh-CN
+Temple	寺庙	zh-CN
+System Conflux	系统汇流中心	zh-CN
+System Capital-Complex	复合型恒星系首府	zh-CN
+Syndicate Front Corporations	犯罪集团皮包公司	zh-CN
+Symbol of Purity	纯净之识	zh-CN
+Planetary Supercomputer	星球超级计算机	zh-CN
+Subversive Shrine	邪教神殿	zh-CN
+Stronghold	要塞	zh-CN
+Stone Palaces	石头宫殿	zh-CN
+Stellar Devourer Trophy	噬星者战利品	zh-CN
+Spawning Pools	产卵池	zh-CN
+Spare Parts Depot	零件仓库	zh-CN
+Smuggler's Port	走私港	zh-CN
+Slave Processing Facility	奴隶处理设施	zh-CN
+Governor's Estates	总督庄园	zh-CN
+Slave Huts	奴隶棚屋	zh-CN
+Governor's Palace	总督宫殿	zh-CN
+Singularity Core	奇点核心	zh-CN
+Simulation Complex	模拟复合体	zh-CN
+Simulation Center	模拟中心	zh-CN
+Simulation Site	模拟站点	zh-CN
+Sentinel Posts	护卫哨所	zh-CN
+Sensorium Complex	感知复合体	zh-CN
+Sensorium Center	感知中心	zh-CN
+Sensorium Site	感知站点	zh-CN
+Temple of Grand Sacrifice	大祭祀之殿	zh-CN
+Grim Holotemple	恐怖全息寺庙	zh-CN
+Sacrificial Temple	祭祀之殿	zh-CN
+Sacred Nexus	神圣中枢	zh-CN
+Robot Assembly Plants	机器人组装厂	zh-CN
+Resource Silos	资源仓库	zh-CN
+Resort Capital-Complex	度假星首都综合区	zh-CN
+Resort Administration	度假星管理处	zh-CN
+Advanced Research Complexes	高级研究大楼	zh-CN
+Research Complexes	研究大楼	zh-CN
+Research Labs	研究实验室	zh-CN
+Resource Replicator	资源复制器	zh-CN
+Exotic Gas Refineries	异星天然气精炼厂	zh-CN
+Ranger Lodge	护林员小屋	zh-CN
+Plague Research Station	疫病研究站	zh-CN
+Public Relations Firm	公关公司	zh-CN
+Psi Corps	灵能军团	zh-CN
+Resource Processing Center	资源处理中心	zh-CN
+Probability Engine	概率引擎	zh-CN
+Private Military Industries	私人军工厂	zh-CN
+Private Research Enterprises	私人研究企业	zh-CN
+Private Mining Consortium	私人矿业财团	zh-CN
+Primitive Power Plant	原始发电厂	zh-CN
+Primitive Mine	原始矿坑	zh-CN
+Primitive Farms	原始农场	zh-CN
+Primitive Factory	原始工厂	zh-CN
+Primitive Dwellings	粗糙住房	zh-CN
+Regional Capitals	地方首府	zh-CN
+Precinct Houses	警署	zh-CN
+Power Plant V	发电站 V	zh-CN
+Power Plant IV	发电站 IV	zh-CN
+Power Plant III	发电站 III	zh-CN
+Power Plant II	发电站 II	zh-CN
+Power Plant I	发电站 I	zh-CN
+Energy Nexus	能源中枢	zh-CN
+Energy Grid	能源列阵	zh-CN
+Posthumous Employment Center	死后就业中心	zh-CN
+Planetary Shield Generator	行星护盾生成器	zh-CN
+Plague Memorial	疫病纪念碑	zh-CN
+Pirate Free Haven	海盗自由港	zh-CN
+Physics Lab IV	物理实验室 IV	zh-CN
+Physics Lab III	物理实验室 III	zh-CN
+Physics Lab II	物理实验室 II	zh-CN
+Physics Lab I	物理实验室 I	zh-CN
+Particle Accelerator	粒子加速器	zh-CN
+Paradise Dome	乐土园	zh-CN
+Overseer Residences	监工住宅	zh-CN
+Organic Sanctuary	有机庇护所	zh-CN
+Organic Paradise	有机天堂	zh-CN
+Offspring Nest	子嗣巢穴	zh-CN
+Odd Factory	古怪工厂	zh-CN
+Numistic Shrine	拜金教神龛	zh-CN
+Nutrient Paste Facility	营养膏工厂	zh-CN
+Nourishment Center	营养中心	zh-CN
+Noble Estates	贵族庄园	zh-CN
+Neuro-Electric Amplifier	神经电流放大器	zh-CN
+Network Junction	网络枢纽	zh-CN
+House of Apotheosis	尸解仙堂	zh-CN
+Chamber of Elevation	升格之室	zh-CN
+Auto-Forge	纳米熔炉	zh-CN
+Nanite Transmuter	纳米变形器	zh-CN
+Mutant Landfill	变异填埋场	zh-CN
+Mote Harvesting Traps	微粒捕获阱	zh-CN
+Ministry of Production	生产部	zh-CN
+Ministry of Benevolence	仁爱部	zh-CN
+Mining Network V	复合矿场 V	zh-CN
+Mining Network IV	复合矿场 IV	zh-CN
+Mining Network III	复合矿场 III	zh-CN
+Mining Network II	复合矿场 II	zh-CN
+Mining Network I	复合矿场 I	zh-CN
+Mineral Purification Plants	矿物处理站	zh-CN
+Mineral Purification Hubs	矿物处理中心	zh-CN
+Mineral Processing Plant II	矿物处理厂 II	zh-CN
+Mineral Processing Plant I	矿物处理厂 I	zh-CN
+Mercenary Liaison Office	佣兵联络处	zh-CN
+Military Academy	军事学院	zh-CN
+Master Archive	主档案库	zh-CN
+Planetary Capital	行星都城	zh-CN
+Maintenance Depots	维护站	zh-CN
+Primary Nexus	主控枢纽	zh-CN
+Planetary Processor	行星处理器	zh-CN
+Primary Nexus	主控枢纽	zh-CN
+Planetary Processor	星球处理器	zh-CN
+Administrative Array	管理阵列	zh-CN
+Administrative Array	管理阵列	zh-CN
+Machine Assembly Plants	机械组装厂	zh-CN
+Machine Assembly Complex	机械组装复合体	zh-CN
+Luxury Residences	奢侈住所	zh-CN
+Processing Center	加工厂	zh-CN
+Junkheap	垃圾堆	zh-CN
+Research Institute	研究中心	zh-CN
+Imperial Center	帝国中枢	zh-CN
+Imperial Complex	帝国主巢	zh-CN
+Imperial Concession Port	帝国特许口岸	zh-CN
+Imperial Palace	帝国宫殿	zh-CN
+Illicit Research Labs	非法研究实验室	zh-CN
+Hypercomms Forum	超光速通讯论坛	zh-CN
+Hyper-Entertainment Forums	极乐广场	zh-CN
+Hydroponics Farm V	水培农场 V	zh-CN
+Hydroponics Farm IV	水培农场 IV	zh-CN
+Hydroponics Farm III	水培农场 III	zh-CN
+Hydroponics Farm II	水培农场 II	zh-CN
+Hydroponics Farm I	水培农场 I	zh-CN
+Hydroponics Farms	水培农场	zh-CN
+Cyto-Revitalization Centers	细胞修复中心	zh-CN
+Holotemple	全息神殿	zh-CN
+Holo-Theatres	全息影像剧场	zh-CN
+Hive Warren	蜂巢养殖场	zh-CN
+Hive Synapse	蜂巢突触	zh-CN
+Synaptic Nodes	突触节点	zh-CN
+Hive Nexus	蜂巢枢纽	zh-CN
+Confluence of Thought	思想集簇	zh-CN
+Synaptic Clusters	突触群	zh-CN
+Hive Core	蜂巢核心	zh-CN
+Heritage Site	传承遗迹	zh-CN
+Hall of Judgment	审判厅	zh-CN
+Security Zone	安保中心	zh-CN
+Solar Power Processor	太阳能处理器	zh-CN
+Habitat Central Control	居住站控制中心	zh-CN
+Laboratory Complex	实验中心	zh-CN
+Habitat Administration	居住站行政中心	zh-CN
+Leisure District	娱乐区域	zh-CN
+Habitat Administration	居住站行政中心	zh-CN
+Astro-Mining Bay	外太空采矿港	zh-CN
+Agricultural Zone	农业区	zh-CN
+Ether Drake Shrine	以太巨龙神坛	zh-CN
+Dragonslayer Monument	屠龙者纪念碑	zh-CN
+Great Pyramid	大金字塔	zh-CN
+Grand Embassy Complex	宏伟大使馆大楼	zh-CN
+Gas Extraction Wells	气体采集井	zh-CN
+Galactic Stock Exchange	星际交易所	zh-CN
+Galactic Memorial	星海纪念堂	zh-CN
+Pillar of Quietus	静谧之柱	zh-CN
+Sanctuary of Repose	长眠庇护所	zh-CN
+Gaia Seeders - Final Phase	盖亚播种器 - 收尾阶段	zh-CN
+Gaia Seeders - Phase 3	盖亚播种器 - 三期阶段	zh-CN
+Gaia Seeders - Phase 2	盖亚播种器 - 二期阶段	zh-CN
+Gaia Seeders - Phase 1	盖亚播种器 - 一期阶段	zh-CN
+Alloy Nano-Plants	纳米合金工厂	zh-CN
+Alloy Mega-Forges	巨型合金熔炉	zh-CN
+Alloy Foundries	合金铸造厂	zh-CN
+Fortress	堡垒	zh-CN
+Food Processing Facilities	食物加工厂	zh-CN
+Food Processing Centers	食物处理中心	zh-CN
+Fast Food Chain	快餐连锁	zh-CN
+Xeno Preserve	外星保护区	zh-CN
+Aegis Complex	神盾基地	zh-CN
+Sky-Dome	空中穹顶	zh-CN
+Civilian Repli-Complexes	民用复制厂群	zh-CN
+Civilian Fabricators	民用工业中心	zh-CN
+Civilian Industries	民用工业体	zh-CN
+Expanded Warren	拓展养殖场	zh-CN
+Executive Retreat	高管度假村	zh-CN
+Engineering Facility IV	工程实验室 IV	zh-CN
+Engineering Facility III	工程实验室 III	zh-CN
+Engineering Facility II	工程实验室 II	zh-CN
+Engineering Facility I	工程实验室 I	zh-CN
+Energy Nexus	能源中枢	zh-CN
+Energy Grid	输电网络	zh-CN
+Empyrean Shrine	苍穹古龛	zh-CN
+Embassy Complex	大使馆大楼	zh-CN
+Drone Storage	无人机库	zh-CN
+Upgraded Drone Storage	升级版无人机库	zh-CN
+Dread Encampment	恐惧营地	zh-CN
+Disinformation Center	假情报中心	zh-CN
+Dimensional Fabricator	次元制造机	zh-CN
+Deployment Post	部署前哨	zh-CN
+Dark Matter Power Plant	暗物质发电站	zh-CN
+Kha'lanka Crystal Plant	卡兰卡水晶合成厂	zh-CN
+Synthetic Crystal Plants	水晶合成厂	zh-CN
+Crystal Mines	水晶矿井	zh-CN
+Cryonic Clones	冷冻克隆体	zh-CN
+Crude Huts	简陋棚屋	zh-CN
+Vault of Acquisitions	收藏宝库	zh-CN
+Business Management Nexus	商业管理枢纽	zh-CN
+Corporate Culture Site	企业文化馆	zh-CN
+Synergy Forum	协同论坛	zh-CN
+Corporate Embassy	企业大使馆	zh-CN
+Control Center	控制中心	zh-CN
+Utopian Communal Housing	乌托邦式公共住房	zh-CN
+Communal Housing	公共住房	zh-CN
+Commercial Zones	商业区	zh-CN
+Commerce Megaplexes	超级商业复合区	zh-CN
+Commercial Forum	商业论坛	zh-CN
+Reassembled Ship Shelter	舰船改装庇护所	zh-CN
+Clone Vats	克隆仓	zh-CN
+Ancient Clone Vat	远古克隆仓	zh-CN
+Gene Clinics	基因诊所	zh-CN
+Class-4 Singularity	四级奇点	zh-CN
+Citadel of Faith	信念堡垒	zh-CN
+Chemical Plants	化学厂	zh-CN
+System Capital-Complex	复合型恒星系首府	zh-CN
+Planetary Capital	行星都城	zh-CN
+Planetary Administration	行星首府	zh-CN
+Planetary Administration	行星首府	zh-CN
+Bureaucratic Complex	官僚机构	zh-CN
+Administrative Complex	复合型行政区	zh-CN
+Administrative Park	行政园区	zh-CN
+Administrative Offices	行政办公楼	zh-CN
+Biolab IV	生物实验室 IV	zh-CN
+Biolab III	生物实验室 III	zh-CN
+Biolab II	生物实验室 II	zh-CN
+Biolab I	生物实验室 I	zh-CN
+Bio-Reprocessing Plants	有机回收中心	zh-CN
+Bio-Reactor	生物反应堆	zh-CN
+Betharian Power Plant	贝塞里安发电站	zh-CN
+Basic Science Lab	基础科学实验室	zh-CN
+Auto-Curating Vault	自新博物馆	zh-CN
+Autochthon Monument	先驱者纪念碑	zh-CN
+Ministry of Culture	文化中心	zh-CN
+Art Monument	艺术纪念碑	zh-CN
+Animal Evaluation Laboratory	动物评估实验室	zh-CN
+Ancient Palace	远古宫殿	zh-CN
+Autonomous Fabricators	自动化工厂	zh-CN
+Ancient Cryo-Chamber	远古冷冻室	zh-CN
+Ancient Control Center	远古控制中心	zh-CN
+Precursor Archives	先驱者档案馆	zh-CN
+Amusement Megaplex	游乐城	zh-CN
+Alpha Hub	阿尔法枢纽	zh-CN
+Omega Alignment	欧米伽同调装置	zh-CN
+Loop Institute	圆环学院	zh-CN
+Spiral-Feed Power Hub	螺旋发电池	zh-CN
+Agri-Processing Complex	农业加工厂	zh-CN
+Affluence Center	财富中心	zh-CN
+Betharian Power Plant	贝赛里安发电站	zh-CN
+Void Dwellers	虚空居者	zh-CN
+Tree of Life	生命之树	zh-CN
+Knights of the Toxic God	毒圣骑士	zh-CN
+Syncretic Evolution	协同进化	zh-CN
+Subterranean	地底人	zh-CN
+Slingshot to the Stars	射向星际	zh-CN
+Your Ladder To The Sky	通天之梯	zh-CN
+Teachers of the Shroud	虚境导师	zh-CN
+On the Shoulders of Giants	屹于巨人之肩	zh-CN
+Shattered Ring	破碎之环	zh-CN
+Separatists	分离主义者	zh-CN
+Scion	先辈子弟	zh-CN
+Remnants	复国孑遗	zh-CN
+Progenitor Hive	始祖蜂巢	zh-CN
+Post-Apocalyptic	后启示录	zh-CN
+Payback	血债血偿	zh-CN
+Overtuned	强夺天工	zh-CN
+Ocean Paradise	海洋天堂	zh-CN
+Necrophage	食尸文化	zh-CN
+Mechanist	机械师	zh-CN
+Resource Consolidation	资源统合	zh-CN
+Lost Colony	失落行星	zh-CN
+Calamitous Birth	降世灾星	zh-CN
+Life-Seeded	生命之籽	zh-CN
+Liberated	赢得解放	zh-CN
+Khanate Successor	可汗的继业者	zh-CN
+Imperial Liege	帝国领主	zh-CN
+Imperial Fiefdom	帝国封邑	zh-CN
+Here Be Dragons	与龙共舞	zh-CN
+Hegemon Subordinate	霸主部从	zh-CN
+Hegemon	一方霸主	zh-CN
+Galactic Doorstep	繁星门阶	zh-CN
+Fear of the Dark	黑暗之怖	zh-CN
+Elder Race	长者之裔	zh-CN
+Enlightened	启蒙开化	zh-CN
+Doomsday	末日将临	zh-CN
+Daemonic Incursion	恶魔侵军	zh-CN
+Enlightened	发展中文明	zh-CN
+Prosperous Unification	繁荣一统	zh-CN
+Common Ground	共同命运	zh-CN
+Common Ground	共同命运	zh-CN
+Clone Army	克隆大军	zh-CN
+Broken Shackles	粉碎的枷锁	zh-CN
+Warrior Culture	尚武文化	zh-CN
+Trading Posts	交易所	zh-CN
+Trading Conglomerate	贸易集团	zh-CN
+Mutagenic Spas	诱变水疗中心	zh-CN
+The Wheel	造轮术	zh-CN
+Technocracy	技术治国	zh-CN
+Syncretic Evolution	协同进化	zh-CN
+Slaver Guilds	奴贩公会	zh-CN
+Shroudwalker Enclave	虚境行者城邦	zh-CN
+Shared Burdens	同甘共苦	zh-CN
+Shadow Council	影子内阁	zh-CN
+Secret of Fire	火的奥秘	zh-CN
+Scavengers	拾荒者	zh-CN
+Salvager Enclave	打捞者城邦	zh-CN
+Ruthless Competition	恶性竞争	zh-CN
+Revanchist Fervor	复仇狂热	zh-CN
+Relentless Industrialists	冷酷实业家	zh-CN
+Reanimators	逝者军势	zh-CN
+Public Relations Specialists	公共关系专家	zh-CN
+Psionic Sovereign	天选帝君	zh-CN
+Privatized Exploration	私人探险	zh-CN
+Private Prospectors	民营勘探者	zh-CN
+Private Military Companies	私营军事公司	zh-CN
+Post-Apocalyptic	后启示录	zh-CN
+Pompous Purists	夸耀纯净派	zh-CN
+Police State	警察国度	zh-CN
+Pleasure Seekers	寻乐者	zh-CN
+Philosopher King	哲人王	zh-CN
+Permanent Employment	永身雇佣制	zh-CN
+Parliamentary System	议会制度	zh-CN
+Naval Contractors	舰队承包商	zh-CN
+Nationalistic Zeal	国民主义热忱	zh-CN
+Mining Guilds	矿业工会	zh-CN
+Military Order	军事教团	zh-CN
+Meritocracy	精英政治	zh-CN
+Merchant Guilds	商人公会	zh-CN
+Mercenary Enclave	佣兵城邦	zh-CN
+Memorialists	记念主义	zh-CN
+Media Conglomerate	传媒集团	zh-CN
+Mechanist	机械师	zh-CN
+Corrupted Defense Directives	崩坏的防御指令	zh-CN
+Zero-Waste Protocols	零废弃物协议	zh-CN
+Warbots	战争机器	zh-CN
+Unitary Cohesion	一体化	zh-CN
+Hyper Lubrication Basin	超润滑洗槽	zh-CN
+Determined Exterminator	铁心灭绝者	zh-CN
+Rogue Servitor	失控机仆	zh-CN
+Rockbreakers	碎岩机	zh-CN
+Rapid Replicator	快速复制者	zh-CN
+Fallen Machine Intelligence	失落机械智能	zh-CN
+Static Research Analysis	静态研究分析	zh-CN
+OTA Updates	空中下载升级	zh-CN
+Memorialist	纪念主义	zh-CN
+Maintenance Protocols	维护协议	zh-CN
+Introspective	自检	zh-CN
+Factory Overclocking	超负荷工厂	zh-CN
+Exploration protocols	探险协议	zh-CN
+Delegated Functions	模块化功能	zh-CN
+Organic Reprocessing	有机改造	zh-CN
+Built to Last	强力续航	zh-CN
+Constructobot	施工机器人	zh-CN
+Driven Assimilator	同化斗士	zh-CN
+Elevational Hypotheses	升格假设	zh-CN
+Life-Seeded	生命之籽	zh-CN
+Lethargic Leadership	暮气沉沉的领袖	zh-CN
+Landed Nobility	采邑贵族	zh-CN
+Inward Perfection	内圣之道	zh-CN
+Indentured Assets	契约资产	zh-CN
+Increasing Urbanization	迈向城市化	zh-CN
+Imperial Cult	帝国信仰	zh-CN
+Idyllic Bloom	田园绽放	zh-CN
+Idealistic Foundation	理想本心	zh-CN
+Permutation Pools	重构池	zh-CN
+Subsumed Will	意志整合	zh-CN
+Subspace Ephapse	亚空间突触	zh-CN
+Strength of Legions	军团之威	zh-CN
+Stargazers	观星者	zh-CN
+Pooled Knowledge	集中知识	zh-CN
+One Mind	唯一意志	zh-CN
+Natural Neural Network	天然神经网络	zh-CN
+Memorialist	记念主义	zh-CN
+Idyllic Bloom	田园绽放	zh-CN
+Empath	心有灵犀	zh-CN
+Divided Attention	一心多用	zh-CN
+Terravore	噬岩者	zh-CN
+Devouring Swarm	噬杀蜂群	zh-CN
+Cordyceptic Drones	虫草工蜂	zh-CN
+Organic Reprocessing	有机再加工	zh-CN
+Ascetic	禁欲主义	zh-CN
+Elevational Contemplations	升格凝想	zh-CN
+Heroic Past	英雄过往	zh-CN
+Great Khan's Vision	大可汗的愿景	zh-CN
+Great Khan's Legacy	大可汗的遗产	zh-CN
+Gospel of the Masses	百姓福音	zh-CN
+Corporate Sovereign	商贾霸权	zh-CN
+Galactic Sovereign	星海霸业	zh-CN
+Functional Architecture	实用建筑	zh-CN
+Free Traders	自由商人	zh-CN
+Free Haven	自由庇护所	zh-CN
+Franchising	特许经营	zh-CN
+Flat World Theory	平坦世界论	zh-CN
+Final Defense Directives	最终防御指令	zh-CN
+Feudal Society	封建社会	zh-CN
+Fanatic Purifiers	种族洁癖	zh-CN
+Exalted Priesthood	崇高圣职	zh-CN
+Environmentalist	环保主义者	zh-CN
+Empire in Decline	衰落的帝国	zh-CN
+Efficient Bureaucracy	高效吏治	zh-CN
+Eager Explorers	渴求的探险家	zh-CN
+Distinguished Admiralty	卓越海军	zh-CN
+Diplomatic Corps	外交使团	zh-CN
+Diadochus	继业者	zh-CN
+Corporate Death Cult	死亡教企	zh-CN
+Death Cult	死亡教团	zh-CN
+Cutthroat Politics	面具帝国	zh-CN
+Custodian Matrix	监护矩阵	zh-CN
+Criminal Heritage	罪犯世家	zh-CN
+Masterful Crafters	能工巧匠	zh-CN
+Corvée System	徭役制	zh-CN
+Mutagenic Spas	诱变水疗中心	zh-CN
+Scavengers	整修部门	zh-CN
+Relentless Industrialists	冷酷实业家	zh-CN
+Corporate Hedonism	企业享乐主义	zh-CN
+Corporate Dominion	企业国度	zh-CN
+Mastercraft Inc.	巧手公司	zh-CN
+Catalytic Recyclers	催化回收	zh-CN
+Ascensionists	超宇企业	zh-CN
+Anglers	网捕作业	zh-CN
+Citizen Service	公民兵役	zh-CN
+Catalytic Processing	催化加工	zh-CN
+Absolute Commodifiers	绝对商品化者	zh-CN
+Mercantile Priesthood	贸易圣职	zh-CN
+Orlan Topless Pyramid	奥伦无顶金字塔	zh-CN
+Byzantine Bureaucracy	拜占庭式官僚	zh-CN
+Brand Loyalty	品牌忠诚	zh-CN
+Beacon of Liberty	自由灯塔	zh-CN
+Barbaric Despoilers	野蛮掠夺者	zh-CN
+Reactivated Custodian Matrix	重启的监护矩阵	zh-CN
+Atmospheric Pollution	大气污染	zh-CN
+Ascensionists	飞升主义	zh-CN
+Artist Collective	艺术家协会	zh-CN
+Aristocratic Elite	贵族精英	zh-CN
+Anglers	渔夫	zh-CN
+Ancient Preservers	远古守护者	zh-CN
+Ancient Machine Intelligence	远古机械智能	zh-CN
+Ancient Caches of Technology	古代科技贮藏	zh-CN
+Anarcho-Tribalism	无政府部落	zh-CN
+Agrarian Idyll	田园牧歌	zh-CN
+Beastmasters	万兽之王	zh-CN
+Bulwark Battlewright	戍邦战匠	zh-CN
+520THz Emitter	520THz发射器	zh-CN
+450THz Emitter	450THz发射器	zh-CN
+650THz Emitter	650THz发射器	zh-CN
+Devastator Torpedoes	毁灭者鱼雷	zh-CN
+Armored Torpedoes	装甲鱼雷	zh-CN
+Space Torpedoes	太空鱼雷	zh-CN
+Zero Point Reactor	零点反应堆	zh-CN
+Dark Matter Thrusters	暗物质推进器	zh-CN
+Impulse Thrusters	脉冲推进器	zh-CN
+Plasma Thrusters	等离子推进器	zh-CN
+Ion Thrusters	离子推进器	zh-CN
+Chemical Thrusters	化学推进器	zh-CN
+Titan Lance	泰坦光矛	zh-CN
+Fusion Reactor	聚变反应堆	zh-CN
+Fission Reactor	裂变反应堆	zh-CN
+Dark Matter Reactor	暗物质反应堆	zh-CN
+Cold Fusion Reactor	冷核聚变反应堆	zh-CN
+Antimatter Reactor	反物质反应堆	zh-CN
+Infinite Gun	无限机炮	zh-CN
+Defense of Infinite Points	无限点防御	zh-CN
+Swarm Strikers	虫群舰载机	zh-CN
+Whirlwind Missiles	旋风导弹	zh-CN
+Swarmer Missiles	蜂群导弹	zh-CN
+Advanced Strike Craft	先进型舰载机	zh-CN
+Improved Strike Craft	改良型舰载机	zh-CN
+Basic Strike Craft	基础舰载机	zh-CN
+Stellar Plasma	噬星者等离子炮	zh-CN
+Stellar Torpedo	噬星者鱼雷	zh-CN
+Stellar Laser	噬星者激光	zh-CN
+Stellarite Combat Computer	噬星体作战电脑	zh-CN
+Devouring Beam	吞噬光束	zh-CN
+Empty Slot	空槽	zh-CN
+Shield Dampener - Defense Station	护盾挡板 - 防御站	zh-CN
+Empty Slot	空槽	zh-CN
+Empty Slot	空槽	zh-CN
+Zero Point Reactor	零点反应堆	zh-CN
+Offspring Outlook	子嗣瞭望台	zh-CN
+Fusion Reactor	聚变反应堆	zh-CN
+Fission Reactor	裂变反应堆	zh-CN
+Dark Matter Reactor	暗物质反应堆	zh-CN
+Starbase Fire Control	恒星基地火控系统	zh-CN
+Starbase Fire Control	恒星基地火控系统	zh-CN
+Starbase Fire Control	恒星基地火控系统	zh-CN
+Cold Fusion Reactor	冷核聚变反应堆	zh-CN
+Hyperlane Registrar	超空间航道登记处	zh-CN
+Mercenary Garrison	雇佣兵军营	zh-CN
+Bulwark Disintegrator Field	戍邦解离力场	zh-CN
+FTL Inhibitor	超光速抑制器	zh-CN
+Disruption Field Generator	干扰力场发生器	zh-CN
+Bulwark Disintegrator Field	戍邦解离力场	zh-CN
+Communications Jammer	通讯扰乱装置	zh-CN
+Command Center	指挥中心	zh-CN
+Bulwark Shield Magnifier	戍邦护盾增强器	zh-CN
+Antimatter Reactor	反物质反应堆	zh-CN
+Energy Siphon	能量虹吸器	zh-CN
+Cloud Lightning	天云闪电	zh-CN
+Small X-Ray Laser	小型X射线激光	zh-CN
+Small UV Laser	小型紫外激光	zh-CN
+Small Tiyanki Armor	小型缇扬奇装甲	zh-CN
+Small Amoeba Weapon	小型变形虫武器	zh-CN
+Small Hyper Shields	小型高能护盾	zh-CN
+Small Advanced Shields	小型先进护盾	zh-CN
+Small Shields	小型护盾	zh-CN
+Small Improved Deflectors	小型改良偏射盾	zh-CN
+Small Deflectors	小型偏射盾	zh-CN
+Small Scourge Acid Blast	小型天灾酸爆	zh-CN
+Small Red Laser	小型红激光	zh-CN
+Small Psionic Shield	小型灵能护盾	zh-CN
+Small Psionic Barrier	小型灵能屏障	zh-CN
+Small Plasma Cannon	小型等离子加农炮	zh-CN
+Small Plasma Accelerator	小型等离子加速炮	zh-CN
+Small Plasma Thrower	小型等离子发射器	zh-CN
+Small Null Void Beam	小型太虚光束	zh-CN
+Small Cutting Laser	小型切割激光	zh-CN
+Small Gauss Cannon	小型高斯炮	zh-CN
+Small Advanced Railgun	小型先进型磁轨炮	zh-CN
+Small Railgun	小型磁轨炮	zh-CN
+Small Coilgun	小型线圈炮	zh-CN
+Small Mass Driver	小型物质加速炮	zh-CN
+Small Gamma Laser	小型伽马激光	zh-CN
+Small UV Laser	小型紫外激光	zh-CN
+Small Matter Disintegrator	小型物质分解器	zh-CN
+Small Dragonscale Armor	小型龙鳞装甲	zh-CN
+Small Phased Disruptor	小型相位裂解炮	zh-CN
+Small Ion Disruptor	小型离子裂解炮	zh-CN
+Small Disruptor	小型裂解炮	zh-CN
+Small Dark Matter Deflectors	小型暗物质偏导护盾	zh-CN
+Small Shard Thrower	小型碎片发射器	zh-CN
+Small Shard Thrower	小型碎片发射器	zh-CN
+Small Shard Thrower	小型碎片发射器	zh-CN
+Small Shard Thrower	小型碎片发射器	zh-CN
+Small Shard Thrower	小型碎片发射器	zh-CN
+Small Shard Thrower	小型碎片发射器	zh-CN
+Small Shard Thrower	小型碎片发射器	zh-CN
+Small Shard Thrower	小型碎片发射器	zh-CN
+Small Crystal-Forged Plating	小型水晶锻造镀层	zh-CN
+Small Crystal-Infused Plating	小型水晶复合镀层	zh-CN
+Small Blue Laser	小型蓝激光	zh-CN
+Small Neutronium Armor	小型零素装甲	zh-CN
+Small Durasteel Armor	小型耐钢装甲	zh-CN
+Small Plasteel Armor	小型塑钢装甲	zh-CN
+Small Ceramo-Metal Armor	小型金瓷装甲	zh-CN
+Small Nanocomposite Armor	小型纳米装甲	zh-CN
+Dark Matter Thrusters	暗物质推进器	zh-CN
+Impulse Thrusters	脉冲推进器	zh-CN
+Plasma Thrusters	等离子推进器	zh-CN
+Ion Thrusters	离子推进器	zh-CN
+Chemical Thrusters	化学推进器	zh-CN
+Targeting Grid	制导阵列	zh-CN
+Subspace Snare	亚空间陷阱	zh-CN
+Strike Command	舰载机指挥部	zh-CN
+Shield Dampener	护盾阻尼	zh-CN
+Target Acquisition Array	目标获取阵列	zh-CN
+Quantum Destabilizer	量子去稳器	zh-CN
+ECM Emitters	电子对抗发射器	zh-CN
+Offspring Oversight	子嗣监管台	zh-CN
+Nanobot Cloud	纳米机器云	zh-CN
+Inspiring Presence	振奋人心	zh-CN
+Subspace Amplifier	亚空间增强器	zh-CN
+Empty Slot	空槽	zh-CN
+Electromagnetic Disruptor	电磁干扰器	zh-CN
+Munitions Plant	军火工厂	zh-CN
+Bulwark Battlewright Repairs	戍邦损管技术	zh-CN
+Shield Capacitor	护盾电容	zh-CN
+Tachyon Sensors	快子传感器	zh-CN
+Subspace Sensors	亚空间传感器	zh-CN
+Gravitic Sensors	重力传感器	zh-CN
+Radar System	雷达系统	zh-CN
+Scrap Launcher	废品发射器	zh-CN
+Advanced Reactor Booster	先进反应堆增压器	zh-CN
+Improved Reactor Booster	改良反应堆增压器	zh-CN
+Reactor Booster	反应堆增压器	zh-CN
+Psi Jump Drive	灵能跃迁引擎	zh-CN
+Psionic Blast	灵爆	zh-CN
+Guardian Point-Defense	守护者点防御	zh-CN
+Barrier Point-Defense	屏障点防御	zh-CN
+Sentinel Point-Defense	哨兵点防御	zh-CN
+Zero Point Reactor	零点反应堆	zh-CN
+Fusion Reactor	聚变反应堆	zh-CN
+Fission Reactor	裂变反应堆	zh-CN
+Dark Matter Reactor	暗物质反应堆	zh-CN
+Cold Fusion Reactor	冷核聚变反应堆	zh-CN
+Antimatter Reactor	反物质反应堆	zh-CN
+Star Cracker	星爆器	zh-CN
+Global Pacifier	安乐天使	zh-CN
+Neutron Sweep	中子灭杀	zh-CN
+Nanobot Diffuser	纳米灾疫	zh-CN
+Divine Enforcer	天神裁决	zh-CN
+Deluge Machine	天洪浩荡	zh-CN
+World Cracker	地爆天星	zh-CN
+Perdition Beam	炼狱射线	zh-CN
+Ion Cannon	离子加农炮	zh-CN
+Orbital Trash Disperser	轨道垃圾发射器	zh-CN
+Marauder Missiles	掠夺者导弹	zh-CN
+Quantum Missiles	量子导弹	zh-CN
+Antimatter Missiles	反物质导弹	zh-CN
+Fusion Missiles	聚变核导弹	zh-CN
+Nuclear Missiles	核导弹	zh-CN
+Medium X-Ray Laser	中型X射线激光	zh-CN
+Medium UV Laser	中型紫外激光	zh-CN
+Medium Tiyanki Armor	中型缇扬奇装甲	zh-CN
+Medium Hyper Shields	中型高能护盾	zh-CN
+Medium Advanced Shields	中型先进护盾	zh-CN
+Medium Shields	中型护盾	zh-CN
+Medium Improved Deflectors	中型改良偏射盾	zh-CN
+Medium Deflectors	中型偏射盾	zh-CN
+Scourge Acid Blast	天灾酸爆	zh-CN
+Medium Red Laser	中型红激光	zh-CN
+Medium Psionic Shield	中型灵能护盾	zh-CN
+Medium Psionic Barrier	中型灵能屏障	zh-CN
+Unidentified Energy Emitter	不明能量发射器	zh-CN
+Medium Plasma Cannon	中型等离子加农炮	zh-CN
+Medium Plasma Accelerator	中型等离子加速炮	zh-CN
+Medium Plasma Thrower	中型等离子发射器	zh-CN
+Medium Null Void Beam	中型太虚光束	zh-CN
+Medium Cutting Laser	中型切割激光	zh-CN
+Medium Gauss Cannon	中型高斯炮	zh-CN
+Medium Advanced Railgun	中型先进型磁轨炮	zh-CN
+Medium Railgun	中型磁轨炮	zh-CN
+Medium Coilgun	中型线圈炮	zh-CN
+Medium Mass Driver	中型物质加速炮	zh-CN
+Medium Gamma Laser	中型伽马激光	zh-CN
+Medium UV Laser	中型紫外激光	zh-CN
+Medium Matter Disintegrator	中型物质分解器	zh-CN
+Medium Dragonscale Armor	中型龙鳞装甲	zh-CN
+Medium Phased Disruptor	中型相位裂解炮	zh-CN
+Medium Ion Disruptor	中型离子裂解炮	zh-CN
+Medium Disruptor	中型裂解炮	zh-CN
+Medium Dark Matter Deflectors	中型暗物质偏导护盾	zh-CN
+Medium Shard Thrower	中型碎片发射器	zh-CN
+Medium Shard Thrower	中型碎片发射器	zh-CN
+Medium Shard Thrower	中型碎片发射器	zh-CN
+Medium Shard Thrower	中型碎片发射器	zh-CN
+Medium Shard Thrower	中型碎片发射器	zh-CN
+Medium Shard Thrower	中型碎片发射器	zh-CN
+Medium Shard Thrower	中型碎片发射器	zh-CN
+Medium Shard Thrower	中型碎片发射器	zh-CN
+Medium Crystal-Forged Plating	中型水晶锻造镀层	zh-CN
+Medium Crystal-Infused Plating	中型水晶复合镀层	zh-CN
+Medium Blue Laser	中型蓝激光	zh-CN
+Medium Neutronium Armor	中型零素装甲	zh-CN
+Medium Durasteel Armor	中型耐钢装甲	zh-CN
+Medium Plasteel Armor	中型塑钢装甲	zh-CN
+Medium Ceramo-Metal Armor	中型金瓷装甲	zh-CN
+Medium Nanocomposite Armor	中型纳米装甲	zh-CN
+Giga Cannon	千兆级加农炮	zh-CN
+Mega Cannon	兆级加农炮	zh-CN
+Large X-Ray Laser	大型X射线激光	zh-CN
+Large UV Laser	大型紫外激光	zh-CN
+Large Tiyanki Armor	大型缇扬奇装甲	zh-CN
+Large Amoeba Weapon	大型变形虫武器	zh-CN
+Large Hyper Shields	大型高能护盾	zh-CN
+Large Advanced Shields	大型先进护盾	zh-CN
+Large Shields	大型护盾	zh-CN
+Large Improved Deflectors	大型改良偏射盾	zh-CN
+Large Deflectors	大型偏射盾	zh-CN
+Scout Wing	侦察机中队	zh-CN
+Large Scourge Missile	大型天灾导弹	zh-CN
+Large Red Laser	大型红激光	zh-CN
+Large Psionic Shield	大型灵能护盾	zh-CN
+Large Psionic Barrier	大型灵能屏障	zh-CN
+Large Plasma Cannon	大型等离子加农炮	zh-CN
+Large Plasma Accelerator	大型等离子加速炮	zh-CN
+Large Plasma Thrower	大型等离子发射器	zh-CN
+Large Null Void Beam	大型太虚光束	zh-CN
+Large Gauss Cannon	大型高斯炮	zh-CN
+Large Advanced Railgun	大型先进型磁轨炮	zh-CN
+Large Railgun	大型磁轨炮	zh-CN
+Large Coilgun	大型线圈炮	zh-CN
+Large Mass Driver	大型物质加速炮	zh-CN
+Large Gamma Laser	大型伽马激光	zh-CN
+Large Matter Disintegrator	大型物质分解器	zh-CN
+Large Dragonscale Armor	大型龙鳞装甲	zh-CN
+Large Dark Matter Deflectors	大型暗物质偏导护盾	zh-CN
+Large Shard Thrower	大型碎片发射器	zh-CN
+Large Shard Thrower	大型碎片发射器	zh-CN
+Large Shard Thrower	大型碎片发射器	zh-CN
+Large Shard Thrower	大型碎片发射器	zh-CN
+Large Shard Thrower	大型碎片发射器	zh-CN
+Large Shard Thrower	大型碎片发射器	zh-CN
+Large Shard Thrower	大型碎片发射器	zh-CN
+Large Shard Thrower	大型碎片发射器	zh-CN
+Large Crystal-Forged Plating	大型水晶锻造镀层	zh-CN
+Large Crystal-Infused Plating	大型水晶复合镀层	zh-CN
+Large Blue Laser	大型蓝激光	zh-CN
+Large Neutronium Armor	大型零素装甲	zh-CN
+Large Durasteel Armor	大型耐钢装甲	zh-CN
+Large Plasteel Armor	大型塑钢装甲	zh-CN
+Large Ceramo-Metal Armor	大型金瓷装甲	zh-CN
+Large Nanocomposite Armor	大型纳米装甲	zh-CN
+Kinetic Artillery	先进动能火炮	zh-CN
+Kinetic Battery	动能火炮	zh-CN
+Jump Drive	跃迁引擎	zh-CN
+Zero Point Reactor	零点反应堆	zh-CN
+Dark Matter Reactor	暗物质反应堆	zh-CN
+Hyper Drive III	超空间引擎 III	zh-CN
+Hyper Drive II	超空间引擎 II	zh-CN
+Hyper Drive I	超空间引擎 I	zh-CN
+Swarm Strikers	虫群舰载机	zh-CN
+Bio-Sensors	生化传感器	zh-CN
+Bio-Propulsion	生化推进器	zh-CN
+Bio-Drive	生化引擎	zh-CN
+Nanite Fighters	纳米战斗机	zh-CN
+Energy Sphere	能量球	zh-CN
+Energy Arc	能量弧	zh-CN
+Energy Arc	能量弧	zh-CN
+Flak Artillery	重型高射炮	zh-CN
+Flak Cannons	高射加农炮	zh-CN
+Flak Battery	高射炮	zh-CN
+Auxiliary Fire-control	辅助火控	zh-CN
+Enigmatic Encoder	神秘编码器	zh-CN
+Enigmatic Disruption Field	神秘干扰力场	zh-CN
+Enigmatic Decoder	神秘解码器	zh-CN
+Neutron Launchers	中子发射器	zh-CN
+Proton Launchers	质子发射器	zh-CN
+Tachyon Lance	快子光矛	zh-CN
+Particle Lance	粒子光矛	zh-CN
+No FTL Inhibitor	无超光速拦截器	zh-CN
+No FTL Drive	无超光速引擎	zh-CN
+Precision Drone	精密无人机	zh-CN
+Dragon's Breath	龙息	zh-CN
+Dragon's Breath	龙息	zh-CN
+Drake's Lightning	龙之闪电	zh-CN
+Drake's Lightning	龙之闪电	zh-CN
+Wing Skewer	翼叉	zh-CN
+Wing Skewer	翼叉	zh-CN
+Dimensional Striker	位面打击者	zh-CN
+Dimensional Beam	位面光束	zh-CN
+Dimensional Guard	位面守卫	zh-CN
+Dimensional Render	位面递归者	zh-CN
+Dimensional Ripper	位面撕裂者	zh-CN
+Zero Point Reactor	零点反应堆	zh-CN
+Dark Matter Thrusters	暗物质推进器	zh-CN
+Impulse Thrusters	脉冲推进器	zh-CN
+Plasma Thrusters	等离子推进器	zh-CN
+Ion Thrusters	离子推进器	zh-CN
+Chemical Thrusters	化学推进器	zh-CN
+Fusion Reactor	聚变反应堆	zh-CN
+Fission Reactor	裂变反应堆	zh-CN
+Dark Matter Reactor	暗物质反应堆	zh-CN
+Cold Fusion Reactor	冷核聚变反应堆	zh-CN
+Antimatter Reactor	反物质反应堆	zh-CN
+Zero Point Reactor	零点反应堆	zh-CN
+Dark Matter Thrusters	暗物质推进器	zh-CN
+Impulse Thrusters	脉冲推进器	zh-CN
+Plasma Thrusters	等离子推进器	zh-CN
+Ion Thrusters	离子推进器	zh-CN
+Chemical Thrusters	化学推进器	zh-CN
+Fusion Reactor	聚变反应堆	zh-CN
+Fission Reactor	裂变反应堆	zh-CN
+Dark Matter Reactor	暗物质反应堆	zh-CN
+Cold Fusion Reactor	冷核聚变反应堆	zh-CN
+Antimatter Reactor	反物质反应堆	zh-CN
+Zero Point Reactor	零点反应堆	zh-CN
+Fusion Reactor	聚变反应堆	zh-CN
+Fission Reactor	裂变反应堆	zh-CN
+Dark Matter Reactor	暗物质反应堆	zh-CN
+Cold Fusion Reactor	冷核聚变反应堆	zh-CN
+Antimatter Reactor	反物质反应堆	zh-CN
+Sapient Combat Computer (Swarm)	智慧战斗电脑（蜂拥）	zh-CN
+Precognitive Interface (Swarm)	预知接口（蜂拥）	zh-CN
+Basic Combat Computer	基础作战电脑	zh-CN
+Combat Computer (Swarm)	作战电脑（蜂拥）	zh-CN
+Autonomous Ship Intellect (Swarm)	自律舰船智能（蜂拥）	zh-CN
+Advanced Combat Computer (Swarm)	先进作战电脑（蜂拥）	zh-CN
+Sapient Combat Computer (Platform)	智慧战斗电脑（平台）	zh-CN
+Precognitive Interface (Platform)	预知接口（平台）	zh-CN
+Basic Combat Computer	基础作战电脑	zh-CN
+Combat Computer (Platform)	作战电脑（平台）	zh-CN
+Autonomous Ship Intellect (Platform)	自律舰船智能（平台）	zh-CN
+Advanced Combat Computer (Platform)	先进作战电脑（平台）	zh-CN
+Sapient Combat Computer (Picket)	智慧战斗电脑（哨戒）	zh-CN
+Precognitive Interface (Picket)	预知接口（哨戒）	zh-CN
+Basic Combat Computer	基础作战电脑	zh-CN
+Combat Computer (Picket)	作战电脑（哨戒）	zh-CN
+Autonomous Ship Intellect (Picket)	自律舰船智能（哨戒）	zh-CN
+Advanced Combat Computer (Picket)	先进作战电脑（哨戒）	zh-CN
+Sapient Combat Computer (Line)	智慧战斗电脑（线列）	zh-CN
+Precognitive Interface (Line)	预知接口（线列）	zh-CN
+Basic Combat Computer	基础作战电脑	zh-CN
+Combat Computer (Line)	作战电脑（线列）	zh-CN
+Autonomous Ship Intellect (Line)	自律舰船智能（线列）	zh-CN
+Advanced Combat Computer (Line)	先进作战电脑（线列）	zh-CN
+Basic Combat Computer	基础作战电脑	zh-CN
+Colossus Combat Computer	巨像作战电脑	zh-CN
+Sapient Combat Computer (Carrier)	知性作战电脑（航母）	zh-CN
+Precognitive Interface (Carrier)	预知接口（航母）	zh-CN
+Combat Computer (Carrier)	作战电脑（航母）	zh-CN
+Autonomous Ship Intellect (Carrier)	自律舰船智能（航母）	zh-CN
+Advanced Combat Computer (Carrier)	先进作战电脑（航母）	zh-CN
+Sapient Combat Computer (Artillery)	智慧战斗电脑（炮击）	zh-CN
+Precognitive Interface (Artillery)	预知接口（炮击）	zh-CN
+Basic Combat Computer	基础作战电脑	zh-CN
+Combat Computer (Artillery)	作战电脑（炮击）	zh-CN
+Autonomous Ship Intellect (Artillery)	自律舰船智能（炮击）	zh-CN
+Advanced Combat Computer (Artillery)	先进作战电脑（炮击）	zh-CN
+Zero Point Reactor	零点反应堆	zh-CN
+Dark Matter Thrusters	暗物质推进器	zh-CN
+Impulse Thrusters	脉冲推进器	zh-CN
+Plasma Thrusters	等离子推进器	zh-CN
+Ion Thrusters	离子推进器	zh-CN
+Chemical Thrusters	化学推进器	zh-CN
+Dark Matter Reactor	暗物质反应堆	zh-CN
+Large Caravan Cannon	大型商队护航火炮	zh-CN
+Medium Caravan Cannon	中型商队护航火炮	zh-CN
+Small Caravan Cannon	小型商队护航火炮	zh-CN
+Bio-Sensors	生化传感器	zh-CN
+Bio-Propulsion	生化推进器	zh-CN
+Bio-Drive	生化引擎	zh-CN
+Zero Point Reactor	零点反应堆	zh-CN
+Dark Matter Thrusters	暗物质推进器	zh-CN
+Impulse Thrusters	脉冲推进器	zh-CN
+Plasma Thrusters	等离子推进器	zh-CN
+Ion Thrusters	离子推进器	zh-CN
+Chemical Thrusters	化学推进器	zh-CN
+Fusion Reactor	聚变反应堆	zh-CN
+Fission Reactor	裂变反应堆	zh-CN
+Dark Matter Reactor	暗物质反应堆	zh-CN
+Cold Fusion Reactor	冷核聚变反应堆	zh-CN
+Antimatter Reactor	反物质反应堆	zh-CN
+Nanite Repair System	纳米修复系统	zh-CN
+Regenerative Hull Tissue	再生舰体组织	zh-CN
+Stormfire Autocannon	火风暴机关炮	zh-CN
+Ripper Autocannon	撕裂者机关炮	zh-CN
+Autocannon	机关炮	zh-CN
+Focused Arc Emitter	聚能电弧发射器	zh-CN
+Arc Emitter	电弧发射器	zh-CN
+Amoeba Flagella	变形虫鞭毛	zh-CN
+Seeker Drones	搜寻者无人机	zh-CN
+Advanced Afterburners	先进加力燃烧室	zh-CN
+Afterburners	加力燃烧室	zh-CN
+Trade District	贸易区划	zh-CN
+Research Segment	研究区段	zh-CN
+Nexus Segment	中枢区段	zh-CN
+Industrial Segment	工业区段	zh-CN
+Hive Segment	蜂巢区段	zh-CN
+Generator Segment	发电区段	zh-CN
+Agricultural Segment	农业区段	zh-CN
+Commercial Segment	商业区段	zh-CN
+City Segment	城市区段	zh-CN
+Nexus District	中枢区划	zh-CN
+Mining District	采矿区划	zh-CN
+Mining District	采矿区划	zh-CN
+Industrial District	工业区划	zh-CN
+Hive District	蜂巢区划	zh-CN
+Zero-G Research District	零重力研究区划	zh-CN
+Astro-Mining Bay	航天采矿湾	zh-CN
+Industrial District	工业区划	zh-CN
+Habitation District	居住站区划	zh-CN
+Reactor District	反应堆区划	zh-CN
+Leisure District	休闲区划	zh-CN
+Trade District	贸易区划	zh-CN
+Generator District	发电区划	zh-CN
+Generator District	发电区划	zh-CN
+Agriculture District	农业区划	zh-CN
+Agriculture District	农业区划	zh-CN
+City District	城市区划	zh-CN
+Ecclesiastical Arcology	教会理想城	zh-CN
+Sanctuary Arcology	庇护所理想城	zh-CN
+Leisure Arcology	休闲理想城	zh-CN
+Residential Arcology	居住理想城	zh-CN
+Factory Arcology	工业理想城	zh-CN
+Foundry Arcology	铸造理想城	zh-CN
+Administrative Arcology	行政理想城	zh-CN
+Xenophobe	排外主义	zh-CN
+Xenophile	亲外主义	zh-CN
+Spiritualist	唯心主义	zh-CN
+Pacifist	和平主义	zh-CN
+Militarist	军国主义	zh-CN
+Materialist	唯物主义	zh-CN
+Gestalt Consciousness	格式塔意识	zh-CN
+Fanatic Xenophobe	极端排外主义	zh-CN
+Fanatic Xenophile	极端亲外主义	zh-CN
+Fanatic Spiritualist	极端唯心主义	zh-CN
+Fanatic Pacifist	极端和平主义	zh-CN
+Fanatic Militarist	极端军国主义	zh-CN
+Fanatic Materialist	极端唯物主义	zh-CN
+Fanatic Egalitarian	极端平等主义	zh-CN
+Fanatic Authoritarian	极端威权主义	zh-CN
+Egalitarian	平等主义	zh-CN
+Authoritarian	威权主义	zh-CN
+Mardak Neutralizer	马达克消灭者	zh-CN
+Vol Defender	沃尔防御者	zh-CN
+Vol Fury	沃尔狂怒	zh-CN
+Mardak Annihilator	马达克歼灭者	zh-CN
+Enigmatic Cache	神秘容器	zh-CN
+Wraith	幽魂	zh-CN
+Voidspawn	虚空孳孽	zh-CN
+Void Weaver	虚空编织者	zh-CN
+Void Shaper	虚空塑造者	zh-CN
+Unbidden Starbase	破界者恒星基地	zh-CN
+Unbidden Portal	破界之门	zh-CN
+Unbidden Anchor	破界之锚	zh-CN
+Tiyanki Hatchling	缇扬奇幼体	zh-CN
+Tiyanki Cow	雌性缇扬奇	zh-CN
+Tiyanki Calf	缇扬奇幼崽	zh-CN
+Tiyanki Bull	雄性缇扬奇	zh-CN
+Swarm Transport	虫群运输船	zh-CN
+Swarm Starbase	虫群恒星基地	zh-CN
+Swarm Small	小型虫群	zh-CN
+Swarm Queen	虫后	zh-CN
+Swarm Large	大型虫群	zh-CN
+Swarm Constructor	虫群建造船	zh-CN
+Swarm Colonizer	虫群殖民船	zh-CN
+Swarm Carrier	虫群母船	zh-CN
+Stellarite	噬星虫	zh-CN
+Spectral Wraith 650THz	光谱幽魂650THz	zh-CN
+Spectral Wraith 520THz	光谱幽魂520THz	zh-CN
+Spectral Wraith 450THz	光谱幽魂450THz	zh-CN
+Small Crystal Entity Yellow Elite	精英小型黄色晶态实体	zh-CN
+Small Crystal Entity Yellow	小型黄色晶态实体	zh-CN
+Small Crystal Entity Red Elite	精英小型红色晶态实体	zh-CN
+Small Crystal Entity Red	小型红色晶态实体	zh-CN
+Small Crystal Entity Green Elite	精英小型绿色晶态实体	zh-CN
+Small Crystal Entity Green	小型绿色晶态实体	zh-CN
+Small Crystal Entity Blue Elite	精英小型蓝色晶态实体	zh-CN
+Small Crystal Entity Blue	小型蓝色晶态实体	zh-CN
+Sky Dragon Fledgling	幼天龙	zh-CN
+Sky Dragon	天龙	zh-CN
+Shroudwalker Enclave Station	虚境行者城邦空间站	zh-CN
+Shroud Manifestation	虚境显圣	zh-CN
+Havzhiva	哈伏日娃	zh-CN
+Shroud Avatar	灵能化身	zh-CN
+Grandest Dragon	大龙	zh-CN
+Servitor	机械侍从	zh-CN
+Caravan Schooner	大蓬车	zh-CN
+Arctrellis	拱架	zh-CN
+Sanctuary Core	避难所核心	zh-CN
+Salvager Enclave Station	打捞者城邦空间站	zh-CN
+S875.1 Warform	S875.1战争形体	zh-CN
+Revenant	葛洛布	zh-CN
+Reaver	加甘姆	zh-CN
+Icicle	冰柱	zh-CN
+Pirate Nest	海贼老巢	zh-CN
+Nanite Mothership	纳米机器人母舰	zh-CN
+Nanite Interdictor	纳米机器人拦截舰	zh-CN
+Nanite Factory	纳米机器人工厂	zh-CN
+Simulated Dragonspawn	模拟龙	zh-CN
+Mercenary Enclave Station	佣兵城邦空间站	zh-CN
+Medium Crystal Entity Yellow Elite	精英中型黄色晶态实体	zh-CN
+Medium Crystal Entity Yellow	中型黄色晶态实体	zh-CN
+Medium Crystal Entity Red Elite	精英中型红色晶态实体	zh-CN
+Medium Crystal Entity Red	中型红色晶态实体	zh-CN
+Medium Crystal Entity Green Elite	精英中型绿色晶态实体	zh-CN
+Medium Crystal Entity Green	中型绿色晶态实体	zh-CN
+Medium Crystal Entity Blue Elite	精英中型蓝色晶态实体	zh-CN
+Medium Crystal Entity Blue	中型蓝色晶态实体	zh-CN
+Void Home	虚空之家	zh-CN
+Large Crystal Entity Yellow Elite	精英大型黄色晶态实体	zh-CN
+Large Crystal Entity Yellow	大型黄色晶态实体	zh-CN
+Large Crystal Entity Red Elite	精英大型红色晶态实体	zh-CN
+Large Crystal Entity Red	大型红色晶态实体	zh-CN
+Large Crystal Entity Green Elite	精英大型绿色晶态实体	zh-CN
+Large Crystal Entity Green	大型绿色晶态实体	zh-CN
+Large Crystal Entity Blue Elite	精英大型蓝色晶态实体	zh-CN
+Large Crystal Entity Blue	大型蓝色晶态实体	zh-CN
+Hive Asteroid	蜂巢小行星	zh-CN
+Nanite Entity	纳米机器个体	zh-CN
+Grand Dragon	大龙	zh-CN
+Kaprok	卡普洛克	zh-CN
+Audon Caretaker Unit	奥隆看护者单元	zh-CN
+Euthanizer	痛苦终结者	zh-CN
+Dragonspawn	龙子	zh-CN
+Dimensional Horror	位面之魇	zh-CN
+Unthra	恩斯拉	zh-CN
+Wirsik	伟斯克	zh-CN
+Warform Carrier	战体运兵船	zh-CN
+Vigil Two	守夜二号	zh-CN
+Vigil One	守夜一号	zh-CN
+Final Bastion	最终堡垒	zh-CN
+Curator Enclave Station	策展人城邦空间站	zh-CN
+Crystal Nidus	水晶巢穴	zh-CN
+Devourer	吞噬者	zh-CN
+Cracked Crystalline Shard	破碎的晶态裂片	zh-CN
+Lithoid Meteorite	石质生物陨石	zh-CN
+Cloud Entity	云实体	zh-CN
+Crystalline Station	水晶站	zh-CN
+Caravan Beacon	行商信标	zh-CN
+Battlewright	战匠	zh-CN
+Black Earl	黑伯爵	zh-CN
+Ermeh	埃尔梅	zh-CN
+Nabaz	纳巴兹	zh-CN
+Eddek	埃德克	zh-CN
+Hebehr	赫伯尔	zh-CN
+Simne	希姆尼	zh-CN
+Artist Enclave Station	艺术家城邦空间站	zh-CN
+Ancient Warden	远古看守者	zh-CN
+Ancient Vault	远古堡垒	zh-CN
+Ancient Sentinel	远古哨兵	zh-CN
+Expansion Drone	扩张无人机	zh-CN
+Expansion Barge	扩张船	zh-CN
+Ancient Mining Drone	古代采矿无人机	zh-CN
+Ancient Guardian	远古守护者	zh-CN
+Ancient Destroyer	古代驱逐舰	zh-CN
+Ancient Defender	远古防卫者	zh-CN
+Ancient Combat Drone	古代战斗无人机	zh-CN
+Space Amoeba Centenarian	百岁太空变形虫	zh-CN
+Aberrant Portal	背道之门	zh-CN
+Aberrant Anchor	背道之锚	zh-CN
+AI Transport	人工智能运输船	zh-CN
+AI Starbase	人工智能恒星基地	zh-CN
+Master Core	主核	zh-CN
+AI Core	人工智能核心	zh-CN
+AI Constructor	人工智能建造船	zh-CN
+AI Colonizer	人工智能殖民船	zh-CN
+AH4B	亚哈船长号	zh-CN
+War Council	战争议会	zh-CN
+Trader Enclave	商人城邦	zh-CN
+Trade League	贸易联盟	zh-CN
+Successor Khanate	继任可汗部落	zh-CN
+Subversive Cult	邪教集团	zh-CN
+Star Empire	星辰帝国	zh-CN
+Stagnant Ascendancy	停滞圣权	zh-CN
+Shroudwalker Enclave	虚境行者城邦	zh-CN
+Salvager Enclave	打捞者城邦	zh-CN
+Sacrificial Megachurch	圣祭教堂	zh-CN
+Rational Consensus	理性共识制	zh-CN
+Purity Order	纯净教团	zh-CN
+Purity Assembly	纯净议会	zh-CN
+Purification Committee	净化委员会	zh-CN
+Mortal Empire	凡世帝国	zh-CN
+Military Commissariat	军机委员会	zh-CN
+Mercenary Enclave	佣兵城邦	zh-CN
+Megacorporation	寰宇企业	zh-CN
+MegaChurch	教会商团	zh-CN
+Martial Empire	军武帝国	zh-CN
+Marauder Khanate	掠夺者可汗部落	zh-CN
+Marauder Clans	掠夺者氏族	zh-CN
+Rogue Defense System	失控防御系统	zh-CN
+Autonomous Service Grid	自动服务网络	zh-CN
+Intelligent Research Link	智能研究链路	zh-CN
+Industrial Production Core	工业生产核心	zh-CN
+Artificial Intelligence Network	人工智能网络	zh-CN
+Catalog Index	智库索引	zh-CN
+Imperial Domain	帝国领	zh-CN
+Holy Tribunal	圣庭	zh-CN
+Collective Consciousness	集体意识	zh-CN
+Grim Council	无情议院	zh-CN
+Final Defense Unit	最终防御单位	zh-CN
+Fragmented Nation States	各国独自为政	zh-CN
+Feudal Realms	封建王国	zh-CN
+Horde Successor State	继业者游牧国	zh-CN
+Ravenous Hive	噬杀蜂群	zh-CN
+Custodian Matrix	监护矩阵	zh-CN
+Curator Enclave	策展人城邦	zh-CN
+Criminal Syndicate	犯罪集团	zh-CN
+Communal Parity	平等公社	zh-CN
+Citizen Stratocracy	军政官僚制	zh-CN
+Celestial Empire	天朝上国	zh-CN
+Blood Court	鲜血王庭	zh-CN
+Malfunctioning Custodian	失控监护者	zh-CN
+Bandit Kingdom	匪盗王国	zh-CN
+Bandit Commune	匪盗公社	zh-CN
+Band of Blood	血腥战帮	zh-CN
+Awakened Ascendancy	复兴圣权	zh-CN
+Assembly of Clans	部落联合	zh-CN
+Artist Enclave	艺术家城邦	zh-CN
+Machine Intelligence	机械智能	zh-CN
+Toxic World	剧毒星球	zh-CN
+Shrouded World	虚境星球	zh-CN
+Shielded World	屏障星球	zh-CN
+Shattered Ring World	破碎之环	zh-CN
+Ring World	环形世界	zh-CN
+Shielded Segment	被屏蔽的环形世界区段	zh-CN
+Relic World	遗落星球	zh-CN
+Tomb World	死寂星球	zh-CN
+Nanite World	纳米星球	zh-CN
+Machine World	机械星球	zh-CN
+Infested World	孵化星球	zh-CN
+Hive World	蜂巢星球	zh-CN
+Shielded Habitat	被屏蔽的居住站	zh-CN
+Orbital Habitat	轨道居住站	zh-CN
+Nanite World	纳米星球	zh-CN
+Gaia World	盖亚星球	zh-CN
+Cracked World	破碎星球	zh-CN
+Ring World	环形世界	zh-CN
+Synaptic Lathe	突触凝练机	zh-CN
+Ecumenopolis	都市星球	zh-CN
+Broken World	崩坏星球	zh-CN
+AI World	人工智能星球	zh-CN
+Wild Storms	狂野之风	zh-CN
+Titanic Life	泰坦巨兽	zh-CN
+Chthonian Planet	气殒星核	zh-CN
+Carbon World	碳化世界	zh-CN
+Atmospheric Hallucinogen	致幻大气	zh-CN
+Atmospheric Aphrodisiac	催情大气	zh-CN
+Ancient Orbital Weapon	古代轨道武器	zh-CN
+Ancient Forgeworld	古代铸造星球	zh-CN
+Ancient Factory	古代工厂	zh-CN
+Ancient Automation	古代自动化技术	zh-CN
+Warrior Drone	作战子个体	zh-CN
+Subterranean Liaison Officer	地下住民联络官	zh-CN
+Subterranean Contact Drone	地底交流子个体	zh-CN
+Nemma Mining Drone	尼玛采矿子个体	zh-CN
+Lensing Drone	透镜子个体	zh-CN
+Translucer	转化师	zh-CN
+Titan Hunter	巨兽猎手	zh-CN
+Telepath	灵能使	zh-CN
+Tech-Drone	技工子个体	zh-CN
+Synapse Drone	突触子个体	zh-CN
+Space-Time Anomaly Drone	时空异常子个体	zh-CN
+Toiler	苦工	zh-CN
+Overseer	监工	zh-CN
+Scrap Miner Drone	拆解采矿子个体	zh-CN
+Robot Caretaker	机器人看护者	zh-CN
+Replicator	复制者	zh-CN
+Reassigner	再指派员	zh-CN
+Scavenger	拾荒者	zh-CN
+Prosperity Preacher	繁荣传道者	zh-CN
+Pre-sapient	未开智物种	zh-CN
+Hunter-Seeker Drone	猎寻者子个体	zh-CN
+Distribution Drone	分配子个体	zh-CN
+Overlord Trader	宗主国商人	zh-CN
+Overlord Recruiter Drone	宗主国征兵官子个体	zh-CN
+Overlord Reassigner Drone	宗主国再指派员子个体	zh-CN
+Overlord Ranger Drone	宗主国护林员子个体	zh-CN
+Overlord Propagandist	宗主国宣传家	zh-CN
+Overlord Necromancer Drone	宗主国死灵法师子个体	zh-CN
+Overlord Mortal Initiate Drone	宗主凡体先烈子个体	zh-CN
+Overlord Foundry Drone	宗主国铸造子个体	zh-CN
+Overlord Catalytic Drone	宗主国催化子个体	zh-CN
+Overlord Bio-Trophy Drone	宗主国活体陈设子个体	zh-CN
+Overlord Beholder	宗主国监察官	zh-CN
+Overlord Arborist Drone	宗主国树艺家子个体	zh-CN
+Overlord Academic	宗主国学者	zh-CN
+Grid Amalgamated	并入电网	zh-CN
+Odd Factory Drone	古怪工厂子个体	zh-CN
+Necromancer	死灵法师	zh-CN
+Necrophyte	死徒	zh-CN
+Mote Harvesting Drone	微粒捕获无人机	zh-CN
+Mortal Initiate	凡体先烈	zh-CN
+Mining Drone	采矿子个体	zh-CN
+Mind Thrall	思想仆从	zh-CN
+Maintenance Drone	维护子个体	zh-CN
+Livestock	牲口	zh-CN
+Science Director	科研主管	zh-CN
+Refinery Drone	精炼子个体	zh-CN
+Gas Plant Drone	气体工厂子个体	zh-CN
+Gas Extraction Drone	气体采集无人机	zh-CN
+Caretaker	看护者	zh-CN
+Purging	正在净化	zh-CN
+Duelist	决斗者	zh-CN
+Dimensional Portal Drone	位面传送门研究子个体	zh-CN
+Deviant Drone	反常子个体	zh-CN
+Death Priest	死亡司祭	zh-CN
+Death Chronicler	死亡书录官	zh-CN
+Crystal Mining Drone	水晶开采无人机	zh-CN
+Corrupt Drone	腐化子个体	zh-CN
+Coordinator	协调者	zh-CN
+Chem-Drone	化合子个体	zh-CN
+Cave Cleaner Drone	洞穴清理子个体	zh-CN
+Catalytic Drone	催化子个体	zh-CN
+Calculator	演算者	zh-CN
+Brain Drone	脑部子个体	zh-CN
+Transmuter	转换者	zh-CN
+Transmuter Drone	转换者子个体	zh-CN
+Bio-Trophy	活体陈设	zh-CN
+Lubrication Terminal	润滑终端	zh-CN
+Permutation Attendance Drone	重构护理工蜂	zh-CN
+Mutagenic Spa Attendant	诱变水疗护工	zh-CN
+Undergoing Assimilation	正在同化	zh-CN
+Artisan Drone	工匠工蜂	zh-CN
+Foundry Drone	铸造子个体	zh-CN
+Aid Worker	援建劳工	zh-CN
+Agri-Drone	农业子个体	zh-CN
+Scales of the Worm	时螶之鳞	zh-CN
+Cybrex War Forge	赛博勒克斯兵工厂	zh-CN
+Extradimensional Warlock	异次元术士	zh-CN
+The Last Baol	最后的巴奥	zh-CN
+The Defragmentor	碎片整理程序	zh-CN
+Head of Zarqlan	扎克兰的头颅	zh-CN
+The Rubricator	誊录仪	zh-CN
+Vultaum Reality Perforator	沃陶姆现实透孔仪	zh-CN
+Prethoryn Brood-Queen	索林原虫虫后	zh-CN
+Javorian Pox Sample	贾沃疹样本	zh-CN
+The Omnicodex	有机全典	zh-CN
+Khan's Throne	可汗王座	zh-CN
+Miniature Galaxy	微缩星河	zh-CN
+The Galatron	银河之星	zh-CN
+Ether Drake Trophy	以太巨龙战利品	zh-CN
+Yuht Cryo Core	尤特冷冻核心	zh-CN
+Isolated Contingency Core	独立的肃正核心	zh-CN
+Blade of the Huntress	女猎手之刃	zh-CN
+Trinary Stars	三合星	zh-CN
+Class T Brown Dwarf	T型褐矮星	zh-CN
+Pulsar	脉冲星	zh-CN
+Neutron Star	中子星	zh-CN
+Class M Red Giant	M型红巨星	zh-CN
+Black Hole	黑洞	zh-CN
+Binary Stars	联星	zh-CN
+Hyperlane Registrar	超空间航道登记处	zh-CN
+Transit Hub	运输枢纽	zh-CN
+Trader Proxy Office	贸易代理人办公室	zh-CN
+Titan Assembly Yards	泰坦组装厂	zh-CN
+Target Uplink Computer	目标上行计算机	zh-CN
+Shroud Beacon	虚境信标	zh-CN
+Salvage Works	打捞工房	zh-CN
+The Giga-Mall	超巨型商场	zh-CN
+Synaptic Relays	突触中继器	zh-CN
+Low Gravity Mega-Refiners	低重力巨型精炼器	zh-CN
+Orbital Maintenance Drops	在轨维护投放系统	zh-CN
+Climate Optimization Stations	气候优化站	zh-CN
+Stratospheric Ionization Elements	平流层离子化电热丝	zh-CN
+Orbital Logistics Systems	在轨物流系统	zh-CN
+Orbital Filing System	在轨归档系统	zh-CN
+Alloy Processing Facilities	合金处理工厂	zh-CN
+Resource Silos	资源仓库	zh-CN
+Offworld Trading Company	外星贸易公司	zh-CN
+Offspring Outlook	子嗣瞭望台	zh-CN
+Nebula Refinery	星云精炼厂	zh-CN
+Naval Logistics Office	舰队后勤办公室	zh-CN
+Mercenary Garrison	雇佣兵军营	zh-CN
+Listening Post	监听哨站	zh-CN
+Ice Mining Station	冰开采站	zh-CN
+Hydroponics Bay	水培舱	zh-CN
+Fleet Academy	舰队学院	zh-CN
+Dragon Hatchery	龙孵化器	zh-CN
+Disruption Field Generator	干扰力场发生器	zh-CN
+Defense-Grid Supercomputer	防御网超级电脑	zh-CN
+Deep Space Black Site	深空黑点	zh-CN
+Curator Think Tank	策展人智库	zh-CN
+Crew Quarters	船员居住舱	zh-CN
+Communications Jammer	通讯扰乱装置	zh-CN
+Command Center	指挥中心	zh-CN
+Colossal Assembly Yards	巨像装配厂	zh-CN
+Black Hole Observatory	黑洞瞭望站	zh-CN
+Art College	艺术学院	zh-CN
+Trade Hub	贸易中心	zh-CN
+Solar Panel Network	太阳能电池板	zh-CN
+Shipyard	船坞	zh-CN
+Orbital Shipyard	轨道船坞	zh-CN
+Planetary Defense Batteries	行星防御炮组	zh-CN
+Planetary Defense Hangars	行星防御机库	zh-CN
+Habitation Module	居住模块	zh-CN
+Planetary Defense Guns	行星防御炮	zh-CN
+Orbital Anchorage	轨道锚地	zh-CN
+Missile Battery	导弹发射台	zh-CN
+Hangar Bay	机库	zh-CN
+Gun Battery	动能炮台	zh-CN
+Anchorage	锚地	zh-CN
+Volatile Motes	易爆微粒	zh-CN
+Zro	泽珞	zh-CN
+Yurantic Crystals	育兰晶	zh-CN
+XuraGel	雪拉凝胶	zh-CN
+Terraforming Liquids	地貌改造液体	zh-CN
+Terraforming Gases	地貌改造气体	zh-CN
+Teldar Crystals	特尔达水晶	zh-CN
+Satramene Gas	萨特拉烯	zh-CN
+Riggan Spice	里甘香料	zh-CN
+Pitharan Dust	皮萨兰星尘	zh-CN
+Orillium Ore	奥利姆矿石	zh-CN
+Neutronium Ore	零素矿石	zh-CN
+Muutagan Crystals	穆塔根晶体	zh-CN
+Lythuric Gas	莱素气体	zh-CN
+Living Metal	活体金属	zh-CN
+Garanthium Ore	珈蓝矿	zh-CN
+Engos Vapor	恩吉欧气体	zh-CN
+Gray Scales	灰蛊鳞	zh-CN
+Gray Dust	灰蛊粉尘	zh-CN
+Gray Crystals	灰蛊晶体	zh-CN
+Gray Actuators	灰蛊促动器	zh-CN
+Dark Matter	暗物质	zh-CN
+Betharian Stone	贝塞里安石	zh-CN
+Alien Pets	外星宠物	zh-CN
+Aldar Crystals	傲达水晶	zh-CN
+Nanites	纳米机器人	zh-CN
+Minor Artifacts	稀有文物	zh-CN
+Menace	威慑力	zh-CN
+Feral Insight	野性洞见	zh-CN
+Exotic Gases	异星天然气	zh-CN
+Astral Threads	星界丝缕	zh-CN
+Advanced Logic	超然逻辑	zh-CN
+Vassal	附庸国	zh-CN
+Tributary	朝贡国	zh-CN
+Thrall	仆从国	zh-CN
+Subsidiary	附属公司	zh-CN
+Signatory	条约国	zh-CN
+Satrapy of the Great Khan	大可汗辖地	zh-CN
+Satellite	卫星国	zh-CN
+Dominion	神域	zh-CN
+Zero Point Power	零点能源	zh-CN
+Xeno Outreach Agencies	外星拓展中介	zh-CN
+Wormhole Stabilization	虫洞稳定	zh-CN
+Deep Crust Engineering	地壳深部工程	zh-CN
+Volatile Material Plants	易爆材料生产厂	zh-CN
+Vitality Boosters	活性增强剂	zh-CN
+Unity of Purpose	齐心协力	zh-CN
+Metacognitive Faith	超意识信仰	zh-CN
+Ocean Ecology Management	海洋生态管理	zh-CN
+Devastator Torpedoes	毁灭者鱼雷	zh-CN
+Armored Torpedoes	装甲鱼雷	zh-CN
+Space Torpedoes	太空鱼雷	zh-CN
+Tomb World Adaptation	死寂星球适应	zh-CN
+Titans	泰坦	zh-CN
+Thought Enforcement	思想钢印	zh-CN
+Terrestrial Sculpting	地表塑造	zh-CN
+Telepathy	心灵感应	zh-CN
+Soil Remediation	土壤修复	zh-CN
+Xeno-Hydraulic Mastery	异星水利掌控	zh-CN
+Planetary Resurfacing	行星地貌重塑	zh-CN
+Climate Control Network	气候控制网络	zh-CN
+Selective Defoliants	选择性落叶剂	zh-CN
+Subterranean Colonization	地下殖民	zh-CN
+Dangerous Wildlife Removal	危险野生生物移除	zh-CN
+Synthetic Thought Patterns	综合思维模式	zh-CN
+Synthetic Personality Matrix	合成人人格矩阵	zh-CN
+Synchronized Defenses	同步防御	zh-CN
+Whirlwind Missiles	旋风导弹	zh-CN
+Swarmer Missiles	蜂群导弹	zh-CN
+Swarm Spawning Pools	虫群产卵池	zh-CN
+Subdermal Stimulation	皮下刺激	zh-CN
+Strategic Coordination Center	战略指挥中心	zh-CN
+Citadel	擎天堡	zh-CN
+Star Fortress	星堡	zh-CN
+Starhold	星垒	zh-CN
+Starport	星港	zh-CN
+Frequency Tuning	频率调谐	zh-CN
+Multi-Dimensional Analysis	多维分析	zh-CN
+Autonomous Station Protocols	自主运行空间站协议	zh-CN
+Quantum Probes	量子探测器	zh-CN
+Miniature Containment Fields	微型遏制力场	zh-CN
+Zero-G Laboratories	零重力实验室	zh-CN
+Nanite Mineral Probes	纳米矿物探测器	zh-CN
+Autonomous Mining Drones	自动采矿无人机	zh-CN
+Mineral Cutting Beams	矿石切割束	zh-CN
+Long-Range Mineral Scanners	远距离矿物扫描仪	zh-CN
+Zero-G Refineries	零重力精炼厂	zh-CN
+Corps of Engineers	工兵部队	zh-CN
+Deep Space Defenses	深空防御	zh-CN
+Cloud Lightning Conduits	雷云导线	zh-CN
+Orbital Energy Conversion	轨道能源转化技术	zh-CN
+Secrets of Life	生命的秘密	zh-CN
+Xenobiology	异种生物学	zh-CN
+Biodiversity Studies	生物多样性研究	zh-CN
+Thrall-Worlds	奴隶星球	zh-CN
+Singularity Core	奇点核心	zh-CN
+Neutronium Materials	零素材料	zh-CN
+Durasteel Materials	耐钢材料	zh-CN
+Plasteel Materials	塑钢材料	zh-CN
+Ceramo-Metal Materials	瓷金复合材料	zh-CN
+Nanocomposite Materials	纳米复合材料	zh-CN
+Hyper Shields	超级护盾	zh-CN
+Advanced Shields	先进护盾	zh-CN
+Improved Deflectors	改良偏射盾	zh-CN
+Deflectors	偏射盾	zh-CN
+Shield Capacitors	护盾电容	zh-CN
+Sentry Array	哨兵阵列	zh-CN
+Self-Evolving Logic	自我演化逻辑	zh-CN
+Self-Assembling Components	自动组装部件	zh-CN
+Selected Lineages	择优血脉	zh-CN
+Scourge Missiles	天灾导弹	zh-CN
+Science Nexus	科学枢纽	zh-CN
+Sapient AI	正电子人工智能	zh-CN
+Fungible Circuitry	可替换电路	zh-CN
+Cross-Model Standardization	交叉模组标准化	zh-CN
+Machine Template System	机械模板系统	zh-CN
+Ring World	环形世界	zh-CN
+Resource Processing Algorithms	资源处理算法	zh-CN
+Resort Worlds	度假星球	zh-CN
+Iterative Pilot Training	迭代式飞行员培训	zh-CN
+Synapse Interceptors	突触拦截器	zh-CN
+Loader Efficiency	装载效率	zh-CN
+High-Density Munitions	高密度弹药	zh-CN
+Miniaturized Pre-Igniters	小型预点火装置	zh-CN
+Thermodynamic Yield Control	热力学当量控制	zh-CN
+Flash Coolant	快速冷却剂	zh-CN
+Focusing Arrays	聚焦阵列	zh-CN
+Assembly Algorithms	组装算法	zh-CN
+Gravitational Analysis	引力分析	zh-CN
+L-Gate Insight	L-星门认知	zh-CN
+Extraction Patterns	提取模式	zh-CN
+Transgenic Crops	转基因作物	zh-CN
+Applied Superconductivity	超导应用	zh-CN
+Interstellar Expansion	星际扩张	zh-CN
+Shield Harmonics	护盾数律分析	zh-CN
+Fortified Core Layers	强化核心层	zh-CN
+Synchronized Firing Patterns	同步开火模式	zh-CN
+Cell Revitalization	细胞活力	zh-CN
+Sapient Resource Management	知性资源管理	zh-CN
+Proclamation Broadcasts	公告广播	zh-CN
+Administrative Efficiency	行政效率	zh-CN
+Nerve Dampeners	神经抑制器	zh-CN
+Aggressive Conditioning	主动适应	zh-CN
+Matter Compression	物质压缩	zh-CN
+Admiralty Support Staff	司令幕僚	zh-CN
+Regenerative Hull Tissue	再生舰体组织	zh-CN
+Refit Standards	改装标准	zh-CN
+Rare Crystal Manufacturing	稀有水晶生产	zh-CN
+Quantum Catapult	量子弹弓	zh-CN
+Psionic Theory	灵能理论	zh-CN
+Psionic Suppression	灵能压制	zh-CN
+Psionic Shields	灵能护盾	zh-CN
+Psionic Barrier	灵能屏障	zh-CN
+Psi Jump Drive	灵能跃迁引擎	zh-CN
+Organic Probability Theory	有机概率论	zh-CN
+Numistic Data Modeling	拜金教数据建模	zh-CN
+Precognition Interface	预知接口	zh-CN
+Powered Exoskeletons	动力外骨骼	zh-CN
+Quantum Field Manipulation	量子场操控	zh-CN
+Quantum Energy States	量子能态	zh-CN
+Field Modulation	力场调制	zh-CN
+High-Energy Capacitors	高能电容器	zh-CN
+Planetary Power Grid	行星电力网	zh-CN
+Global Energy Management	全球能源管理	zh-CN
+Positronic Implants	正电子脑植入体	zh-CN
+Plasma Cannons	等离子加农炮	zh-CN
+Plasma Accelerators	等离子加速器	zh-CN
+Plasma Throwers	等离子发射器	zh-CN
+Planetary Unification	行星统一	zh-CN
+Planetary Shields	行星护盾	zh-CN
+Durasteel Infrastructure	耐钢基础设施	zh-CN
+Ceramo-Metal Infrastructure	瓷金基础设施	zh-CN
+Planetary Government	行星政府	zh-CN
+Planetary Defenses	行星防御	zh-CN
+Global Pacification	安乐天使	zh-CN
+Neutron Sweeping	中子灭杀	zh-CN
+Atmospheric Nanobot Dispersal	大气纳米机器人散布	zh-CN
+Divine Stimulus	神圣激素	zh-CN
+Core Cracking	地爆天星	zh-CN
+Pitharan Dust Refining	皮萨兰尘精炼厂	zh-CN
+Space-Time Theory	时空理论	zh-CN
+Applied Quantum Physics	应用量子物理	zh-CN
+Quantum Theory	量子理论	zh-CN
+Penal Colonies	流放地	zh-CN
+Predictive Algorithms	预测算法	zh-CN
+Interlinked Support Systems	互联支援系统	zh-CN
+Active Countermeasures	主动反制	zh-CN
+Idyllic Architecture	田园建筑学	zh-CN
+Orbital Trash Dispersal	轨道垃圾散布	zh-CN
+Orbital Rings	星环基地	zh-CN
+Nutrient Replication	营养复制	zh-CN
+Neural Tissue Engineering	神经组织工程	zh-CN
+Neural Implants	神经植入体	zh-CN
+Nano-Vitality Crops	纳米活性作物	zh-CN
+Nanite Transmutation	纳米变形	zh-CN
+Nanite Repair System	纳米修复系统	zh-CN
+Nanite Autocannon	纳米机关炮	zh-CN
+Nanite Assemblers	纳米装配机	zh-CN
+Morphogenetic Field Mastery	形态发生学精通	zh-CN
+Modular Engineering	模块化工程	zh-CN
+Modular Components	模块化组件	zh-CN
+Marauder Missiles	掠夺者导弹	zh-CN
+Quantum Missiles	量子导弹	zh-CN
+Antimatter Missiles	反物质导弹	zh-CN
+Fusion Missiles	聚变核导弹	zh-CN
+Nuclear Missiles	核导弹	zh-CN
+Mineral Isolation	矿物分离	zh-CN
+Deep Core Mining	近核开采	zh-CN
+Geothermal Fracking	地热能压裂采集	zh-CN
+Mining Drone Lasers	采矿无人机激光	zh-CN
+Advanced Mineral Purification	先进矿物提纯	zh-CN
+Mineral Purification	矿物提纯	zh-CN
+Advanced Mineral Processing	先进矿物处理技术	zh-CN
+Mineral Processing	矿物处理技术	zh-CN
+Zro Distillation	蒸馏泽珞	zh-CN
+Yurantic Crystal Mining	育兰水晶开采	zh-CN
+Mote Stabilization	微粒稳定化	zh-CN
+Teldar Crystal Mining	特达尔晶石开采	zh-CN
+Satramene Refining	萨特拉烯精炼	zh-CN
+Orillium Mining	奥利姆开采	zh-CN
+Neutronium Extraction	零号元素提取	zh-CN
+Living Metal	活体金属	zh-CN
+Garanthium Mining	珈蓝矿开采	zh-CN
+Exotic Gas Extraction	异星天然气开采	zh-CN
+Dark Matter Drawing	暗物质收集	zh-CN
+Betharian Refining	贝赛里安精炼	zh-CN
+Aldar Polishing	傲达水晶采集	zh-CN
+Micro-Replicators	微型复制机	zh-CN
+Mega Shipyard	巨型船坞	zh-CN
+Mega-Engineering	巨型结构工程	zh-CN
+Mega-Assembly Systems	巨型装配系统	zh-CN
+Mega Art Installation	巨型艺术设施	zh-CN
+Mechanized Mining	机械化开采	zh-CN
+Matter Generation	无中生有	zh-CN
+Matter Decompressor	物质解压器	zh-CN
+Gauss Cannons	高斯炮	zh-CN
+Advanced Railguns	先进轨道炮	zh-CN
+Coilguns	线圈炮	zh-CN
+Mass Drivers	质量投射器	zh-CN
+Giga Cannon	千兆级加农炮	zh-CN
+Mega Cannon	兆级加农炮	zh-CN
+Manifest Destiny	昭昭天命	zh-CN
+Lythuric Gas Refining	莱素气体精炼	zh-CN
+Replicator Kiosks	复制机终端	zh-CN
+Nano-Circuit Assembly	纳米电路装配	zh-CN
+Living State	活体国度	zh-CN
+L-Gate Activation	L-星门启动	zh-CN
+Gamma Lasers	伽马激光	zh-CN
+X-Ray Lasers	X射线发射器	zh-CN
+UV Lasers	紫外激光发射器	zh-CN
+Blue Lasers	蓝激光发射器	zh-CN
+Red Lasers	红激光发射器	zh-CN
+Kinetic Artillery	先进动能火炮	zh-CN
+Kinetic Battery	动能火炮	zh-CN
+Jump Drive	跃迁引擎	zh-CN
+Juggernaut	主宰	zh-CN
+Interstellar Fleet Traditions	星际舰队传统	zh-CN
+Interstellar Economics	星际经济学	zh-CN
+Interstellar Campaigns	星际战役	zh-CN
+Interstellar Assembly	星际集会	zh-CN
+Intelligent Factories	智能工厂	zh-CN
+Integrated Cybernetics	整合式义体	zh-CN
+Industrial Agriculture	农业工业化	zh-CN
+Local Hypercommunication	本地超通讯	zh-CN
+Hyper Relays	超空间中继器	zh-CN
+Hyper-Entertainment Forum	极乐广场	zh-CN
+Hyperspace Slipstreams	超空间滑流	zh-CN
+Hyperlane Breach Points	超空间航道突破点	zh-CN
+Hyperspace Travel	超空间移动	zh-CN
+Hydroponics Farming	水培农业	zh-CN
+Agrarian Utopias	农业乌托邦	zh-CN
+Anti-Gravity Engineering	反重力工程	zh-CN
+Weather Control Systems	气候控制系统	zh-CN
+Holographic Rituals	全息仪式	zh-CN
+Holo-Entertainment	全息影像娱乐	zh-CN
+Synaptic Structures	突触建筑	zh-CN
+Confluence of Thought	思想集簇	zh-CN
+Clustered Synapses	簇状突触	zh-CN
+Heritage Sites	传承遗迹	zh-CN
+Advanced Space Habitation	高级太空居住站	zh-CN
+Habitat Expansion	居住站扩建	zh-CN
+Orbital Habitats	轨道居住站	zh-CN
+Ground Defense Planning	地面防御计划	zh-CN
+Interplanetary Research Initiative	跨行星研究倡议	zh-CN
+Global Production Strategy	全球生产策略	zh-CN
+Global Defense Grid	全球防御网络	zh-CN
+Glandular Acclimation	腺体适应	zh-CN
+Genome Mapping	基因图谱	zh-CN
+Genetic Resequencing	基因重组	zh-CN
+Gene Tailoring	基因剪裁	zh-CN
+Gene Seed Purification	基因种子纯化	zh-CN
+Targeted Gene Expressions	基因定向表达	zh-CN
+Gene Crops	转基因作物	zh-CN
+Gene Banks	基因库	zh-CN
+Gateway Construction	星门建造	zh-CN
+Gateway Activation	星门激活	zh-CN
+Gargantuan Evolution	超体进化	zh-CN
+Galactic Markets	泛星系贸易市场	zh-CN
+Galactic Campaigns	星河战役	zh-CN
+Galactic Bureaucracy	星河官僚制	zh-CN
+Galactic Benevolence	银河大同	zh-CN
+Stellar Expansion	星际扩张	zh-CN
+Galactic Administration	星系管理	zh-CN
+Fusion Power	聚变能源	zh-CN
+FTL Inhibition	超光速抑制	zh-CN
+Cyto-Revitalization	细胞修复	zh-CN
+Genetic Healthcare	基因健康保障	zh-CN
+Advanced Food Processing	高级食品加工	zh-CN
+Food Processing	食品加工	zh-CN
+Flak Artillery	重型高射炮	zh-CN
+Flak Cannons	高射加农炮	zh-CN
+Flak Battery	高射炮	zh-CN
+Fission Power	裂变能源	zh-CN
+Extradimensional Weaponry	高维武器	zh-CN
+Speculative Hyperlane Breaching	试验性超空间导航	zh-CN
+Exotic Gas Refining	异星天然气精炼	zh-CN
+Executive Leisure Program	高管休闲项目	zh-CN
+Epigenetic Triggers	表观遗传学触发器	zh-CN
+Enigmatic Encoder	神秘编码器	zh-CN
+Enigmatic Decoder	神秘解码器	zh-CN
+Engos Vapor Refining	恩吉欧蒸汽精炼厂	zh-CN
+Superfluid Materials	超流体材料	zh-CN
+Supersolid Materials	超固体材料	zh-CN
+Nanomechanics	纳米力学	zh-CN
+Neutron Launchers	中子发射器	zh-CN
+Proton Launchers	质子发射器	zh-CN
+Tachyon Lances	快子光矛	zh-CN
+Particle Lances	粒子光矛	zh-CN
+Negative-Time Keys	负时间密钥	zh-CN
+Simultaneous-Collapse Storage	同时崩塌存储	zh-CN
+Quantum Firewalls	量子防火墙	zh-CN
+Embodied Dynamism	具现物力论	zh-CN
+Ecological Adaptation	生态适应	zh-CN
+Eco Simulation	生态模拟	zh-CN
+Dyson Sphere	戴森球	zh-CN
+Artificial Specialists	人造专家	zh-CN
+Artificial Dragonscales	人造龙鳞装甲	zh-CN
+Doctrine: Fleet Liasions	学说：舰队联络	zh-CN
+Doctrine: Interstellar Logistics	学说：星际后勤	zh-CN
+Doctrine: Support Vessels	学说：支援船队	zh-CN
+Doctrine: Fleet Support	学说：舰队支援	zh-CN
+Doctrine: Armada Battle Formation	学说：舰队阵型	zh-CN
+Doctrine: Fluid Fleet Templates	学说：机动舰队模板	zh-CN
+Doctrine: Interstellar Warfare	学说：星际战争	zh-CN
+Doctrine: Reactive Formations	学说：灵巧编队	zh-CN
+Doctrine: Space Combat	学说：太空战斗	zh-CN
+Phase Disruptors	相位裂解炮	zh-CN
+Ion Disruptors	离子裂解炮	zh-CN
+Disruptors	裂解炮	zh-CN
+Destroyers	驱逐舰	zh-CN
+Standardized Destroyer Patterns	标准化驱逐舰模板	zh-CN
+Improved Structural Integrity	改善结构完整性	zh-CN
+Quasi-Dimensional Reflection	准维映射	zh-CN
+Simulated Social Engineering	模拟社会工程	zh-CN
+Quantum Hacking	量子骇客	zh-CN
+Databank Uplinks	数据库上行链路	zh-CN
+Dark Matter Propulsion	暗物质推进	zh-CN
+Dark Matter Power	暗物质能源	zh-CN
+Dark Matter Deflectors	暗物质偏导护盾	zh-CN
+Curator Exploration Lab	策展人探索实验室	zh-CN
+Sociocultural History	社会文化历史	zh-CN
+Crystal-Forged Plating	水晶锻造镀层	zh-CN
+Crystal-Infused Plating	水晶复合镀层	zh-CN
+Self-Aware Colony Ships	自我意识殖民船	zh-CN
+AI-Controlled Colony Ships	人工智能殖民船	zh-CN
+Cruisers	巡洋舰	zh-CN
+Standardized Cruiser Patterns	标准化巡洋舰模板	zh-CN
+Corvettes	护卫舰	zh-CN
+Standardized Corvette Patterns	标准化护卫舰模板	zh-CN
+Predictive Consumerism	预测消费	zh-CN
+Market Analysis Algorithms	市场分析算法	zh-CN
+Construction Templates	建造模板	zh-CN
+Consecration Fields	授圣力场	zh-CN
+Command Matrix	指挥矩阵	zh-CN
+Autonomous Ship Intellects	自主舰船智能	zh-CN
+Sapient Combat Simulations	知性战斗模拟	zh-CN
+Extended Combat Algorithms	拓展战斗算法	zh-CN
+Specialized Combat Computers	专用作战计算机	zh-CN
+Colossi	巨像	zh-CN
+Eco-Integration Studies	生态整合研究	zh-CN
+Foreign Soil Enrichment	外星土壤肥化	zh-CN
+Hostile Environment Adaptation	恶劣环境适应	zh-CN
+Atmospheric Filtering	大气过滤	zh-CN
+New Worlds Protocol	新世界协议	zh-CN
+Colonial Centralization	殖民集中	zh-CN
+Colonial Bureaucracy	殖民官僚制	zh-CN
+Collective Self	集体自我	zh-CN
+Collective Production Methods	集体生产方法	zh-CN
+Cold Fusion Power	冷核聚变能源	zh-CN
+Cloning	克隆	zh-CN
+Climate Restoration	气候复苏	zh-CN
+Centralized Command	集中指挥	zh-CN
+Maximized Productivity	最大化产能	zh-CN
+Efficiencies of Scale	规模效应	zh-CN
+Improved Production	改进生产	zh-CN
+Capacity Boosters	能力增强	zh-CN
+Star Cracker	星爆器	zh-CN
+Biomechanics	生物力学	zh-CN
+Bio-Reactor	生物反应堆	zh-CN
+Binary Motivators	二进制内驱程序	zh-CN
+Battleships	战列舰	zh-CN
+Standardized Battleship Patterns	标准化战列舰模板	zh-CN
+Multi-Dimensional Studies	多维研究	zh-CN
+Exotic Materials Labs	外星材料实验室	zh-CN
+Scientific Method	科学方法	zh-CN
+Industrial Base	工业基地	zh-CN
+Auxiliary Fire-control	辅助火控	zh-CN
+Autonomous Agents	自主代理	zh-CN
+Automated Exploration Protocols	自动探索协议	zh-CN
+Automated Curation Algorithms	自动综合处理算法	zh-CN
+Stormfire Cannons	火风暴机关炮	zh-CN
+Ripper Cannons	撕裂者机关炮	zh-CN
+Autocannons	机关炮	zh-CN
+Assembly Patterns	装配模式	zh-CN
+Interplanetary Expeditionary Forces	星际远征军	zh-CN
+Ascension Theory	飞升理论	zh-CN
+Artificial Moral Codes	人工道德规范	zh-CN
+Curator Archaeology Lab	策展人考古实验室	zh-CN
+Arcane Deciphering	奥术解密	zh-CN
+Focused Arc Emitters	聚能电弧发射器	zh-CN
+Arc Emitters	电弧发射器	zh-CN
+Antimatter Power	反物质能源	zh-CN
+Amoeba Breeding Program	变形虫育种计划	zh-CN
+Nano-Separators	纳米分离器	zh-CN
+Holographic Casts	固态全息铸模	zh-CN
+Xenology	异种生物学	zh-CN
+Omega Theory	欧米伽理论	zh-CN
+Doctrine: Strange Loop	学说：奇异循环	zh-CN
+Entropic Recursion	熵递归	zh-CN
+Advanced Afterburners	先进加力燃烧室	zh-CN
+Afterburners	加力燃烧室	zh-CN
+Durasteel-Laced Alloys	耐钢合金	zh-CN
+Ceramo-Metal Alloys	陶瓷合金	zh-CN
+Administrative AI	管理型人工智能	zh-CN
+Adaptive Combat Algorithms	自适应作战算法	zh-CN
+Adaptive Bureaucracy	灵活机构	zh-CN
+Null Void Beam	太虚光束	zh-CN
